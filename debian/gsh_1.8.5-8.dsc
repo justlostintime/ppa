@@ -2,18 +2,18 @@ Format: 1.0
 Source: gsh
 Binary: gsh
 Architecture: all
-Version: 1.8.5-0ubuntu7
+Version: 1.8.5-8
 Maintainer: Brian G <justlostintime@gmail.com>
 Standards-Version: 3.9.6
 Build-Depends: debhelper (>= 10), gambas3-dev (>= 3.21), gambas3-dev (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
 Package-List:
  gsh deb contrib/shells optional arch=all
 Checksums-Sha1:
- edfb8e9fc1f99ac36f9c8d33f4fe5f8605cc78b3 2254717 gsh_1.8.5.orig.tar.gz
- f93f7d05c6932b373868a18b1ae6b61ff049dd32 11359 gsh_1.8.5-0ubuntu7.diff.gz
+ de438caead3afe9c5bcf2aeaef1678fbbcc7b497 2262696 gsh_1.8.5.orig.tar.gz
+ df9012aa732ff5e11e784014df10581351540505 11604 gsh_1.8.5-8.diff.gz
 Checksums-Sha256:
- 14c70f31df26bbbb0867acee33b31311e91c1f026b03d795b7735cc1702d4a09 2254717 gsh_1.8.5.orig.tar.gz
- b197fdfe1e3e0b0db5dde36c5d09b1d48ac3a811039e4f8cb5fda6baa30eb656 11359 gsh_1.8.5-0ubuntu7.diff.gz
+ 5d7518448ce2cbb5972510a149ead733b4b878fbc97a7f97df44ae79b1dd74cd 2262696 gsh_1.8.5.orig.tar.gz
+ ec13c66ff4e55165350ba6cde320dc03fecd318d434f7a7abf132338a29f018f 11604 gsh_1.8.5-8.diff.gz
 Files:
- 3557f05bb129f8962e7a4e5f308dd83c 2254717 gsh_1.8.5.orig.tar.gz
- 8edd693f3fa9c4567e7340a87146f7eb 11359 gsh_1.8.5-0ubuntu7.diff.gz
+ a8921cd63058e91d0a2dc7cd014599df 2262696 gsh_1.8.5.orig.tar.gz
+ 137fcaeddb48577ebd751ed757d6e518 11604 gsh_1.8.5-8.diff.gz
