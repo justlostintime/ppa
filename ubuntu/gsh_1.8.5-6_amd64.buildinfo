@@ -2,19 +2,19 @@ Format: 1.0
 Source: gsh
 Binary: gsh
 Architecture: all source
-Version: 1.8.5-0ubuntu5
+Version: 1.8.5-6
 Checksums-Md5:
- a70ad728b90cb1e5a6cd4775dfdc449b 1752 gsh_1.8.5-0ubuntu5.dsc
- ba3c1c6366db54a7e03f4dd933d52b8e 1508716 gsh_1.8.5-0ubuntu5_all.deb
+ 8ef7ebcc93656cb2165257e7f38d4249 1724 gsh_1.8.5-6.dsc
+ 7118434636372093d26c9456a937c2af 1509220 gsh_1.8.5-6_all.deb
 Checksums-Sha1:
- 9639758d5b82085166799a9d4fd0313783831019 1752 gsh_1.8.5-0ubuntu5.dsc
- aff82f296495db2a9b8756b382173adaf8f2b562 1508716 gsh_1.8.5-0ubuntu5_all.deb
+ eb476d957b0e9e25235282ef37eb56723f8f7f08 1724 gsh_1.8.5-6.dsc
+ af40018b1f8a1bfc76dfde803d14d2dad1b24e0b 1509220 gsh_1.8.5-6_all.deb
 Checksums-Sha256:
- 0582289a3be9d6b9015a9be84ebe5252dcbaabe687d7b36726309e1322b3df51 1752 gsh_1.8.5-0ubuntu5.dsc
- c3a964dad0122213839baff0a950f10ef77c0ad741a516d6dd147efe553c1143 1508716 gsh_1.8.5-0ubuntu5_all.deb
+ 4e6f5e8d7107c6823b8bf37b8b77584c9f2691b7d7e698b6b61ee9449067372e 1724 gsh_1.8.5-6.dsc
+ c365bb2e636158cc62599a9e6a2f240450fca8e66105bfa9aec97e5508e04cf6 1509220 gsh_1.8.5-6_all.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Sat, 28 Nov 2026 10:31:38 -0800
+Build-Date: Sun, 29 Nov 2026 09:16:40 -0800
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-libraries
@@ -244,5 +244,4 @@ Environment:
  LC_PAPER="en_US.UTF-8"
  LC_TELEPHONE="en_US.UTF-8"
  LC_TIME="en_US.UTF-8"
- LD_LIBRARY_PATH=""
- SOURCE_DATE_EPOCH="1795867200"
+ SOURCE_DATE_EPOCH="1795953600"

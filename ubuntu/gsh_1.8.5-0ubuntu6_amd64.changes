@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Sun, 29 Nov 2026 12:00:00 +0000
+Source: gsh
+Binary: gsh
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.8.5-0ubuntu6
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh        - Gambas interactive shell/scripter Advanced Replacement for sh/bas
+Changes:
+ gsh (1.8.5-0ubuntu6) unstable; urgency=low
+ .
+   * update how screen resize is handled
+Checksums-Sha1:
+ f395db7e26b3810059d12144407ebbb23bd09edc 1752 gsh_1.8.5-0ubuntu6.dsc
+ 44dabda708a2761543752025e6767750d98b6392 11285 gsh_1.8.5-0ubuntu6.diff.gz
+ 2c95475f9a1caeadaa37e182223a9cdbc943ae14 1509192 gsh_1.8.5-0ubuntu6_all.deb
+ e60af81cb23076b0fea7d32e49a86d1f221a20c4 9155 gsh_1.8.5-0ubuntu6_amd64.buildinfo
+Checksums-Sha256:
+ ce62f93b508921a4619e28e80587b614e3db37470db9c38a6ab6eb5ff5e127ab 1752 gsh_1.8.5-0ubuntu6.dsc
+ 6fdca5076a0279858f61504478730c2c30175e89210f9bd5dd95082b256dad4d 11285 gsh_1.8.5-0ubuntu6.diff.gz
+ e6800fefe85d72b9e3b91bb1a1485c8e01d5df295719080c34ac8b73e099e128 1509192 gsh_1.8.5-0ubuntu6_all.deb
+ f63668c8e1dc74b261caa88aca0b8c28db214bb9230e634481ed45444c4cc14e 9155 gsh_1.8.5-0ubuntu6_amd64.buildinfo
+Files:
+ b2ee4db9b7074542fa936f7c04c4ec53 1752 contrib/shells optional gsh_1.8.5-0ubuntu6.dsc
+ bbe7303841adcf1c897d6f9cb6d50cf8 11285 contrib/shells optional gsh_1.8.5-0ubuntu6.diff.gz
+ 2a732c97e1e3393f2e6c91f1dc6d2342 1509192 contrib/shells optional gsh_1.8.5-0ubuntu6_all.deb
+ 3f7a2808a7b794f218f373c1ce387e99 9155 contrib/shells optional gsh_1.8.5-0ubuntu6_amd64.buildinfo
