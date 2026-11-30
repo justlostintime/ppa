@@ -14,19 +14,19 @@ Description:
 Changes:
  gsh (1.8.5-8) unstable; urgency=low
  .
-   * New release version
+   * new updates
 Checksums-Sha1:
- 5f6f86f99d4b6c2850fe3ac7643fc0a815387b1e 1724 gsh_1.8.5-8.dsc
- b1fa1727cd92d788eca6b9df1c4105ad83dde1a9 11717 gsh_1.8.5-8.diff.gz
- e2fa4cc64c0ed4d3e44d7649810658c8852f22d2 1517766 gsh_1.8.5-8_all.deb
- 161b43fe89f563d50b858b767f41153c46735413 9106 gsh_1.8.5-8_amd64.buildinfo
+ 85637c4d2d7328a57ecb6808ecbe17fd8b84e959 1724 gsh_1.8.5-8.dsc
+ adb7fd3302c5c27fe87f26158190f6f55ffc17ab 11812 gsh_1.8.5-8.diff.gz
+ 5f4c4cb052ba8ebe94f2fd45b0c1ce6e83814139 1522804 gsh_1.8.5-8_all.deb
+ be04621b47a3e0cb86bf71f658129a399d9aa7d8 9106 gsh_1.8.5-8_amd64.buildinfo
 Checksums-Sha256:
- af2e6bf3c2e7053533e50f21f342932df80b1bdeecf90700444808085348f0bb 1724 gsh_1.8.5-8.dsc
- 713441606bfe43ca5ca1bd770314241a31b36b9dbff6a4b194791a28e1ba3548 11717 gsh_1.8.5-8.diff.gz
- afaf3087c3d870b182bc9772fe9be50744a440e6c927c63c56d93d5551bd44b5 1517766 gsh_1.8.5-8_all.deb
- e4ed8f0c131330210863d7f869243b9ea351be3719308ec93b83431253daa350 9106 gsh_1.8.5-8_amd64.buildinfo
+ 14e18e2cb36b6680acb730300b58af7ad0bd016b406e83f5fb428f20eca81b11 1724 gsh_1.8.5-8.dsc
+ 6e1f55d08294ad0863221a5bb4f5910007fe11c82d7c325d86f32e809055a307 11812 gsh_1.8.5-8.diff.gz
+ 0a0bae52d6ffb2ad1fa30866145b1929ef360c9753d04e19c7fabf625c8d6e06 1522804 gsh_1.8.5-8_all.deb
+ 9c5138cca0ede953eff209e061f36230b377511a778dbc23e7c278dea602a0f3 9106 gsh_1.8.5-8_amd64.buildinfo
 Files:
- dd23f1b241ce756860660de6fb524119 1724 contrib/shells optional gsh_1.8.5-8.dsc
- 18bc75d7380b38edab83b8fa2f2ceae5 11717 contrib/shells optional gsh_1.8.5-8.diff.gz
- 542f917a706f3ef9f9d65df068abe7c6 1517766 contrib/shells optional gsh_1.8.5-8_all.deb
- b39eb43e002f55f1969d6d90b0fbb558 9106 contrib/shells optional gsh_1.8.5-8_amd64.buildinfo
+ 29bba6e4351933d9998c92f738bda2f1 1724 contrib/shells optional gsh_1.8.5-8.dsc
+ 2bf7b10b2168d268c592df580b085d8c 11812 contrib/shells optional gsh_1.8.5-8.diff.gz
+ 494c76347607ed772cf1d572c1235225 1522804 contrib/shells optional gsh_1.8.5-8_all.deb
+ af96346c040c4e1661bf9ffbff3ba61e 9106 contrib/shells optional gsh_1.8.5-8_amd64.buildinfo
