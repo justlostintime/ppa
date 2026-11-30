@@ -533,10 +533,10 @@ Maintainer: Brian G <justlostintime@gmail.com>
 Installed-Size: 4610
 Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
 Filename: ./gsh_1.8.5-0ubuntu8_all.deb
-Size: 1517464
-MD5sum: 277ada90532eb37389db749476e9b935
-SHA1: 5dd19f840649184929d2ec5f1ae6e2fe7b371d5a
-SHA256: 931fa67406b4fd6b5ff8e521ca86dc80c4e033e0212784fddc42a3788d9423bd
+Size: 1517794
+MD5sum: 74c5d8c7fdb41efbd66bf19fbed90b46
+SHA1: 5bf02c66cc68ae3acae769aaa1f770d752235be1
+SHA256: 46ab4bb43ae46e6a5b0134055ec8b200d4ee841604fbff73b0c7a4a8afb25e48
 Section: contrib/shells
 Priority: optional
 Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
@@ -550,10 +550,10 @@ Maintainer: Brian G <justlostintime@gmail.com>
 Installed-Size: 4610
 Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
 Filename: ./gsh_1.8.5-8_all.deb
-Size: 1517398
-MD5sum: 6e6102e9c14623132ec37db5cb674e4d
-SHA1: 1ffd76c23876b2c10908f4442aa7d897f83b8f31
-SHA256: cd506f0d0145802afd95e15723724968eb325dcfded146648130f63b420242a2
+Size: 1517766
+MD5sum: 542f917a706f3ef9f9d65df068abe7c6
+SHA1: e2fa4cc64c0ed4d3e44d7649810658c8852f22d2
+SHA256: afaf3087c3d870b182bc9772fe9be50744a440e6c927c63c56d93d5551bd44b5
 Section: contrib/shells
 Priority: optional
 Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash

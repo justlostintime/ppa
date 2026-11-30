@@ -14,19 +14,19 @@ Description:
 Changes:
  gsh (1.8.5-0ubuntu8) unstable; urgency=low
  .
-   * Final for push
+   * New release version
 Checksums-Sha1:
- d7d087b05423dcf716e4c60113756ef5d59fb4f8 1752 gsh_1.8.5-0ubuntu8.dsc
- 10a260f81ddd1d237c4232429f18ed4e9d3dd207 11677 gsh_1.8.5-0ubuntu8.diff.gz
- 5dd19f840649184929d2ec5f1ae6e2fe7b371d5a 1517464 gsh_1.8.5-0ubuntu8_all.deb
- dbef67f3c26edaf93cce2b53f00c91eb4a64e07d 9155 gsh_1.8.5-0ubuntu8_amd64.buildinfo
+ 2ccee2aab0e823299a99d55398958515fe1beb1d 1752 gsh_1.8.5-0ubuntu8.dsc
+ e15382fbe90f38a71ea85fd2da16733e208e2e59 11788 gsh_1.8.5-0ubuntu8.diff.gz
+ 5bf02c66cc68ae3acae769aaa1f770d752235be1 1517794 gsh_1.8.5-0ubuntu8_all.deb
+ 496e9394cb89492f2a76324628c6a21fccd48dae 9155 gsh_1.8.5-0ubuntu8_amd64.buildinfo
 Checksums-Sha256:
- 3e7cb5e49d9b7260fe103d0944b3c8cc8ab9f2cd1d5202ed98d6e032f2bfd3ae 1752 gsh_1.8.5-0ubuntu8.dsc
- d703cdb19edfb83321230a916a1ffaff8d60afd3e4ce3a189a27d71771628536 11677 gsh_1.8.5-0ubuntu8.diff.gz
- 931fa67406b4fd6b5ff8e521ca86dc80c4e033e0212784fddc42a3788d9423bd 1517464 gsh_1.8.5-0ubuntu8_all.deb
- a55fb0ea859e6cec238042fe5ca0c11cd19de1d0109cdcfc86c5f1e64f49feba 9155 gsh_1.8.5-0ubuntu8_amd64.buildinfo
+ 4434ec62dd44d47a52bd5762ebe2dc3668873bd6a590c660f7bc990b928c4c59 1752 gsh_1.8.5-0ubuntu8.dsc
+ 9e32e57229520a6bbd64edf176435b9c2aa3c2aec049beed3bc50aef898f7a99 11788 gsh_1.8.5-0ubuntu8.diff.gz
+ 46ab4bb43ae46e6a5b0134055ec8b200d4ee841604fbff73b0c7a4a8afb25e48 1517794 gsh_1.8.5-0ubuntu8_all.deb
+ bf45cc3b73e1f36c976b95bd47badb1360ead160bdeebc363161910e3c83b8bb 9155 gsh_1.8.5-0ubuntu8_amd64.buildinfo
 Files:
- 91597287403026cc2bebf5a595576c33 1752 contrib/shells optional gsh_1.8.5-0ubuntu8.dsc
- 16253bbcda64dae212233a69757b65d3 11677 contrib/shells optional gsh_1.8.5-0ubuntu8.diff.gz
- 277ada90532eb37389db749476e9b935 1517464 contrib/shells optional gsh_1.8.5-0ubuntu8_all.deb
- 0b21e841938a238b7d17759da90b810f 9155 contrib/shells optional gsh_1.8.5-0ubuntu8_amd64.buildinfo
+ 5b77c9ef3375701b036b027f48680c45 1752 contrib/shells optional gsh_1.8.5-0ubuntu8.dsc
+ 104ad9f543756447d7543bd34a1fa33a 11788 contrib/shells optional gsh_1.8.5-0ubuntu8.diff.gz
+ 74c5d8c7fdb41efbd66bf19fbed90b46 1517794 contrib/shells optional gsh_1.8.5-0ubuntu8_all.deb
+ 2df968c2b7cdef5d934576099ef7211e 9155 contrib/shells optional gsh_1.8.5-0ubuntu8_amd64.buildinfo
