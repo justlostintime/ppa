@@ -1,5 +1,5 @@
 Format: 1.8
-Date: Sun, 29 Nov 2026 12:00:00 +0000
+Date: Mon, 30 Nov 2026 12:00:00 +0000
 Source: gsh
 Binary: gsh
 Built-For-Profiles: noudeb
@@ -14,19 +14,20 @@ Description:
 Changes:
  gsh (1.8.5-8) unstable; urgency=low
  .
-   * new updates
+   * Update with new restart and playgraond app fixed to calculate width and build
+     cache of playground apps
 Checksums-Sha1:
- 85637c4d2d7328a57ecb6808ecbe17fd8b84e959 1724 gsh_1.8.5-8.dsc
- adb7fd3302c5c27fe87f26158190f6f55ffc17ab 11812 gsh_1.8.5-8.diff.gz
- 5f4c4cb052ba8ebe94f2fd45b0c1ce6e83814139 1522804 gsh_1.8.5-8_all.deb
- be04621b47a3e0cb86bf71f658129a399d9aa7d8 9106 gsh_1.8.5-8_amd64.buildinfo
+ d6bf24c8fe317e4906fa2e6c432d8158aab12efb 1724 gsh_1.8.5-8.dsc
+ 8e5ef334cdf3f535dbb3f5d41796ee316213a307 12123 gsh_1.8.5-8.diff.gz
+ 8b65080cb26be2d076324fae8dd037314afd6c13 1525798 gsh_1.8.5-8_all.deb
+ aaec595b76c310e98185e89126bfbae77e5b58da 9106 gsh_1.8.5-8_amd64.buildinfo
 Checksums-Sha256:
- 14e18e2cb36b6680acb730300b58af7ad0bd016b406e83f5fb428f20eca81b11 1724 gsh_1.8.5-8.dsc
- 6e1f55d08294ad0863221a5bb4f5910007fe11c82d7c325d86f32e809055a307 11812 gsh_1.8.5-8.diff.gz
- 0a0bae52d6ffb2ad1fa30866145b1929ef360c9753d04e19c7fabf625c8d6e06 1522804 gsh_1.8.5-8_all.deb
- 9c5138cca0ede953eff209e061f36230b377511a778dbc23e7c278dea602a0f3 9106 gsh_1.8.5-8_amd64.buildinfo
+ 5124f55259e41a1d2e10eed8fc9053551ee3254e5b99a7581380da284d37211a 1724 gsh_1.8.5-8.dsc
+ 1ae69b8ad9dd352d16bd609ff96a69f340ac4c72de050cb5df879b151eab944a 12123 gsh_1.8.5-8.diff.gz
+ 371b9d77f3f8e209d3daeaee316c9722853a739378ebe6416bbe098aae1f382c 1525798 gsh_1.8.5-8_all.deb
+ df25e7efced68547cab908d22d0b46b4089fc44bce3c769cbb5f04dd71f7cf2f 9106 gsh_1.8.5-8_amd64.buildinfo
 Files:
- 29bba6e4351933d9998c92f738bda2f1 1724 contrib/shells optional gsh_1.8.5-8.dsc
- 2bf7b10b2168d268c592df580b085d8c 11812 contrib/shells optional gsh_1.8.5-8.diff.gz
- 494c76347607ed772cf1d572c1235225 1522804 contrib/shells optional gsh_1.8.5-8_all.deb
- af96346c040c4e1661bf9ffbff3ba61e 9106 contrib/shells optional gsh_1.8.5-8_amd64.buildinfo
+ eca3f07e901a5f0fa242185bfaa925e1 1724 contrib/shells optional gsh_1.8.5-8.dsc
+ 59d278c0e194445d9b91065991174754 12123 contrib/shells optional gsh_1.8.5-8.diff.gz
+ 183fe4e6d183a1320ba48c50056b86a7 1525798 contrib/shells optional gsh_1.8.5-8_all.deb
+ dbbcded9233c1b1bb9134c11010e1ac9 9106 contrib/shells optional gsh_1.8.5-8_amd64.buildinfo
