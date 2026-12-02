@@ -527,16 +527,16 @@ Description: SharedMem is a library to enable shared memory between tasks and...
  This is a Gambas component written in Gambas.
 
 Package: gsh
-Version: 1.8.5-0ubuntu10
+Version: 1.8.5-0ubuntu11
 Architecture: all
 Maintainer: Brian G <justlostintime@gmail.com>
-Installed-Size: 4675
+Installed-Size: 4709
 Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
-Filename: ./gsh_1.8.5-0ubuntu10_all.deb
-Size: 1532948
-MD5sum: 75942012115a432cae7845ac035eff9a
-SHA1: fcad19f02d463b1d5c5ef07a3a26e42c33db3000
-SHA256: b7efe03c5d74adb5e3c26be9c8f7591965283915a8d65120081a4119cefbfb3c
+Filename: ./gsh_1.8.5-0ubuntu11_all.deb
+Size: 1541744
+MD5sum: 49a1899beefdb58fce84d1f7d3f725ae
+SHA1: c93abfb27d13de95c8e923a69378d9197c3c6a04
+SHA256: 915f686e92ba9f7a84d7b2e163c2511adb1010507ad7974926f51374c0e32a8d
 Section: contrib/shells
 Priority: optional
 Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
@@ -544,16 +544,16 @@ Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
  This program is written in Gambas.
 
 Package: gsh
-Version: 1.8.5-10
+Version: 1.8.5-11
 Architecture: all
 Maintainer: Brian G <justlostintime@gmail.com>
-Installed-Size: 4675
+Installed-Size: 4709
 Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
-Filename: ./gsh_1.8.5-10_all.deb
-Size: 1532834
-MD5sum: deabb3503b780d31958d2cbd1d2421f4
-SHA1: 04a2094b27c9a388d5f0c65e2516b2859374610f
-SHA256: aa7ec771b804e316e4760dd00684fe4aeef906c5725914df5cdc2fa4e4dd1613
+Filename: ./gsh_1.8.5-11_all.deb
+Size: 1541632
+MD5sum: ff8bf3e1459863cd7af65237f2174427
+SHA1: 008ebc42e0b16932d8ca3df2104f43ada9c85c29
+SHA256: 8b6f4b1c75c1d76106a374bb077561da1043751369893429824de0be14c6053f
 Section: contrib/shells
 Priority: optional
 Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
