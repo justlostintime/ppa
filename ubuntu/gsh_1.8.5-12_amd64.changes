@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Thu, 03 Dec 2026 12:00:00 +0000
+Source: gsh
+Binary: gsh
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.8.5-12
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh        - Gambas interactive shell/scripter Advanced Replacement for sh/bas
+Changes:
+ gsh (1.8.5-12) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1:
+ 4e1407283524bf13ec2dbc8f8ab8ab4ca8a31c12 1728 gsh_1.8.5-12.dsc
+ d72ce57ae5282453bdc1a08becd0cf4ccf61b1b2 12909 gsh_1.8.5-12.diff.gz
+ 0afc4786e88771cb5c7ce153ec0ed7cb48d4b6d5 1544878 gsh_1.8.5-12_all.deb
+ 5cedd5f089a61887111f1f07fbc4528cbc482eab 9113 gsh_1.8.5-12_amd64.buildinfo
+Checksums-Sha256:
+ 03eb95a170c963c50b6b3160378a3339c824a3924b452930c9f494152974fd8d 1728 gsh_1.8.5-12.dsc
+ 38d2e5d60f7dfd615a780e22046fa3b4f840332bcafb5cc3093b827efd275a7f 12909 gsh_1.8.5-12.diff.gz
+ 0659c0ec96d807495cb80723c543799dbb0663343183a824706d7d52b4bdaf5d 1544878 gsh_1.8.5-12_all.deb
+ 932f4e65e7126c689c939448a6b9845abf60a1efd48ece36ffe677e5b8023f79 9113 gsh_1.8.5-12_amd64.buildinfo
+Files:
+ ace273165ef14c34843c06c40e572b48 1728 contrib/shells optional gsh_1.8.5-12.dsc
+ 0066f652350fbb623e6a6ab57af12b44 12909 contrib/shells optional gsh_1.8.5-12.diff.gz
+ 87049841530de609d3a6a52d62268900 1544878 contrib/shells optional gsh_1.8.5-12_all.deb
+ 0710542823ca9966477ab8d8cd99e357 9113 contrib/shells optional gsh_1.8.5-12_amd64.buildinfo
