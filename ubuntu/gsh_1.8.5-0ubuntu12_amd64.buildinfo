@@ -4,17 +4,17 @@ Binary: gsh
 Architecture: all source
 Version: 1.8.5-0ubuntu12
 Checksums-Md5:
- 0bab118a9a89e824e2ecf82c8ca8ce46 1756 gsh_1.8.5-0ubuntu12.dsc
- db3427629fb5166361c367a9ea891f58 1544918 gsh_1.8.5-0ubuntu12_all.deb
+ dca76aac8214b7da33774b5c95aab95a 1756 gsh_1.8.5-0ubuntu12.dsc
+ 99ab6b650e1887feeecbff4ff201c382 1545784 gsh_1.8.5-0ubuntu12_all.deb
 Checksums-Sha1:
- 36539e75fafd4298e9aeff475b8ada1a0abbfe0c 1756 gsh_1.8.5-0ubuntu12.dsc
- e91045f332c0a8e803f276d3329f01ab6ed47bd6 1544918 gsh_1.8.5-0ubuntu12_all.deb
+ 4e5ac8ef5c2900e0d1e4653dae9f3f2e1e687b6b 1756 gsh_1.8.5-0ubuntu12.dsc
+ 9c6482141e4a5bd44e74951208064f59dbd28a16 1545784 gsh_1.8.5-0ubuntu12_all.deb
 Checksums-Sha256:
- d36cd3fe8196fa17bac7a12ef1846f56222aab1cfc6dc1242108f88224dba9a6 1756 gsh_1.8.5-0ubuntu12.dsc
- 55e0df1824c648f82d789b70543380de0fa46e364dd38c6cccb31c6f38e15c91 1544918 gsh_1.8.5-0ubuntu12_all.deb
+ f0c96e490091e93ee7d276fdf1ada7d34a673713e557971880fb2a5995078e04 1756 gsh_1.8.5-0ubuntu12.dsc
+ f0cbe6792df900a07b32872f55e9bb8210a1d6d3d6c643baad9267fe81ebd32d 1545784 gsh_1.8.5-0ubuntu12_all.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Thu, 03 Dec 2026 09:52:02 -0800
+Build-Date: Thu, 03 Dec 2026 11:49:39 -0800
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-libraries

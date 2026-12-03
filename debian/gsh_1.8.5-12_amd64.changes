@@ -16,17 +16,17 @@ Changes:
  .
    * New release version
 Checksums-Sha1:
- 4e1407283524bf13ec2dbc8f8ab8ab4ca8a31c12 1728 gsh_1.8.5-12.dsc
- d72ce57ae5282453bdc1a08becd0cf4ccf61b1b2 12909 gsh_1.8.5-12.diff.gz
- 0afc4786e88771cb5c7ce153ec0ed7cb48d4b6d5 1544878 gsh_1.8.5-12_all.deb
- 5cedd5f089a61887111f1f07fbc4528cbc482eab 9113 gsh_1.8.5-12_amd64.buildinfo
+ 3ff46409ee9a4842691b377272c2fb57706c7bab 1728 gsh_1.8.5-12.dsc
+ 146fb329d33d0fff3b36fd6d473cba30aed6448e 12967 gsh_1.8.5-12.diff.gz
+ a85b4cec2d6ebb11a69d3b0435f483469d12d1e7 1545764 gsh_1.8.5-12_all.deb
+ 27a7b9cb2c1abce1a7dfe5384b67ed1845771e46 9113 gsh_1.8.5-12_amd64.buildinfo
 Checksums-Sha256:
- 03eb95a170c963c50b6b3160378a3339c824a3924b452930c9f494152974fd8d 1728 gsh_1.8.5-12.dsc
- 38d2e5d60f7dfd615a780e22046fa3b4f840332bcafb5cc3093b827efd275a7f 12909 gsh_1.8.5-12.diff.gz
- 0659c0ec96d807495cb80723c543799dbb0663343183a824706d7d52b4bdaf5d 1544878 gsh_1.8.5-12_all.deb
- 932f4e65e7126c689c939448a6b9845abf60a1efd48ece36ffe677e5b8023f79 9113 gsh_1.8.5-12_amd64.buildinfo
+ 2bcb8cfbb935386c06298e563fdc869862b9085b8867c13e8ed83271e3b5f254 1728 gsh_1.8.5-12.dsc
+ 87e51494fea00103b962f087da9dc258db9b3ac8046fcd88014c3301567ffc09 12967 gsh_1.8.5-12.diff.gz
+ a18d2d76d3bce8563c45d3ac51869604898b12497feb33053192b743afb58efc 1545764 gsh_1.8.5-12_all.deb
+ 1971072648d76633f0c4f901938e569b683cface4a1e5c816a1c05a299ef38bd 9113 gsh_1.8.5-12_amd64.buildinfo
 Files:
- ace273165ef14c34843c06c40e572b48 1728 contrib/shells optional gsh_1.8.5-12.dsc
- 0066f652350fbb623e6a6ab57af12b44 12909 contrib/shells optional gsh_1.8.5-12.diff.gz
- 87049841530de609d3a6a52d62268900 1544878 contrib/shells optional gsh_1.8.5-12_all.deb
- 0710542823ca9966477ab8d8cd99e357 9113 contrib/shells optional gsh_1.8.5-12_amd64.buildinfo
+ 7a264573fd8ac614012cefa1e6f7e990 1728 contrib/shells optional gsh_1.8.5-12.dsc
+ 941fb91b846c3d4c561be49577b3bef7 12967 contrib/shells optional gsh_1.8.5-12.diff.gz
+ cf1ec52d3bbf87982ad6d7e8dfa5d90a 1545764 contrib/shells optional gsh_1.8.5-12_all.deb
+ a46a6c7e31e9faec775e830510ef72a5 9113 contrib/shells optional gsh_1.8.5-12_amd64.buildinfo

@@ -16,17 +16,17 @@ Changes:
  .
    * New release version
 Checksums-Sha1:
- 36539e75fafd4298e9aeff475b8ada1a0abbfe0c 1756 gsh_1.8.5-0ubuntu12.dsc
- 011194f2baadd04913c99536c8fae225f486982f 12981 gsh_1.8.5-0ubuntu12.diff.gz
- e91045f332c0a8e803f276d3329f01ab6ed47bd6 1544918 gsh_1.8.5-0ubuntu12_all.deb
- 9412080ed7b6989084da7131db54bc63e05e55d0 9162 gsh_1.8.5-0ubuntu12_amd64.buildinfo
+ 4e5ac8ef5c2900e0d1e4653dae9f3f2e1e687b6b 1756 gsh_1.8.5-0ubuntu12.dsc
+ 8a98c99208cc9cd4a452bc8ad4ea16d3a6cd4037 13030 gsh_1.8.5-0ubuntu12.diff.gz
+ 9c6482141e4a5bd44e74951208064f59dbd28a16 1545784 gsh_1.8.5-0ubuntu12_all.deb
+ bbbe8f51e1c648b0ebdf28936f8a277ae65f351c 9162 gsh_1.8.5-0ubuntu12_amd64.buildinfo
 Checksums-Sha256:
- d36cd3fe8196fa17bac7a12ef1846f56222aab1cfc6dc1242108f88224dba9a6 1756 gsh_1.8.5-0ubuntu12.dsc
- f4a272c53f6a77c4674d3510dc83ee2d394663d4d9074e67e42fe4d053c28b6c 12981 gsh_1.8.5-0ubuntu12.diff.gz
- 55e0df1824c648f82d789b70543380de0fa46e364dd38c6cccb31c6f38e15c91 1544918 gsh_1.8.5-0ubuntu12_all.deb
- 2fa866922d91485a0a7585d046f696b70485de7816f3b7fcf2e4f653ccdd1a6d 9162 gsh_1.8.5-0ubuntu12_amd64.buildinfo
+ f0c96e490091e93ee7d276fdf1ada7d34a673713e557971880fb2a5995078e04 1756 gsh_1.8.5-0ubuntu12.dsc
+ 08f862a16504e80e951997e1a4712b4511cf0d64acda37ec157817c22e901b65 13030 gsh_1.8.5-0ubuntu12.diff.gz
+ f0cbe6792df900a07b32872f55e9bb8210a1d6d3d6c643baad9267fe81ebd32d 1545784 gsh_1.8.5-0ubuntu12_all.deb
+ 1680871bf87fc85afa605fab4bdbd574880de7a1d14758e2175c8eb90f067694 9162 gsh_1.8.5-0ubuntu12_amd64.buildinfo
 Files:
- 0bab118a9a89e824e2ecf82c8ca8ce46 1756 contrib/shells optional gsh_1.8.5-0ubuntu12.dsc
- 91357ae70362111cf2a281dd0147b3a8 12981 contrib/shells optional gsh_1.8.5-0ubuntu12.diff.gz
- db3427629fb5166361c367a9ea891f58 1544918 contrib/shells optional gsh_1.8.5-0ubuntu12_all.deb
- a67d100a03ba786a7cf3169582fe744c 9162 contrib/shells optional gsh_1.8.5-0ubuntu12_amd64.buildinfo
+ dca76aac8214b7da33774b5c95aab95a 1756 contrib/shells optional gsh_1.8.5-0ubuntu12.dsc
+ f3d06109e4d536f248f79c71670bc056 13030 contrib/shells optional gsh_1.8.5-0ubuntu12.diff.gz
+ 99ab6b650e1887feeecbff4ff201c382 1545784 contrib/shells optional gsh_1.8.5-0ubuntu12_all.deb
+ 7a5841575d58b28965ef6eda63ca66b2 9162 contrib/shells optional gsh_1.8.5-0ubuntu12_amd64.buildinfo

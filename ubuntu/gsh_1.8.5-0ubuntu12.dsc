@@ -9,11 +9,11 @@ Build-Depends: debhelper (>= 10), gambas3-dev (>= 3.21), gambas3-dev (<< 3.99.0)
 Package-List:
  gsh deb contrib/shells optional arch=all
 Checksums-Sha1:
- 031c4a0993c39cc6757d12db94a6b9c2e9c0ae86 2300210 gsh_1.8.5.orig.tar.gz
- 011194f2baadd04913c99536c8fae225f486982f 12981 gsh_1.8.5-0ubuntu12.diff.gz
+ fb0e9f9ba3757090c28f17cb2c3c43fafea86522 2301058 gsh_1.8.5.orig.tar.gz
+ 8a98c99208cc9cd4a452bc8ad4ea16d3a6cd4037 13030 gsh_1.8.5-0ubuntu12.diff.gz
 Checksums-Sha256:
- 9ad6d945dd6aa03878036c27f710b7158e87cd6a0c5e4cb8b0956c6b41087b08 2300210 gsh_1.8.5.orig.tar.gz
- f4a272c53f6a77c4674d3510dc83ee2d394663d4d9074e67e42fe4d053c28b6c 12981 gsh_1.8.5-0ubuntu12.diff.gz
+ 551de789a94fe719ac1452f82a1f3809eaa70cbe8e014b0ad04979b96ad5b9d3 2301058 gsh_1.8.5.orig.tar.gz
+ 08f862a16504e80e951997e1a4712b4511cf0d64acda37ec157817c22e901b65 13030 gsh_1.8.5-0ubuntu12.diff.gz
 Files:
- 5675e14ce010e825fb914152069c35bf 2300210 gsh_1.8.5.orig.tar.gz
- 91357ae70362111cf2a281dd0147b3a8 12981 gsh_1.8.5-0ubuntu12.diff.gz
+ eb2d10e87626ee32bc171d8ae217caff 2301058 gsh_1.8.5.orig.tar.gz
+ f3d06109e4d536f248f79c71670bc056 13030 gsh_1.8.5-0ubuntu12.diff.gz
