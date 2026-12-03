@@ -711,6 +711,40 @@ Description: Scripter Component, execute scripts and load script based plugins
  Scripter Component, execute scripts and load script based plugins
  This is a Gambas library.
 
+Package: westwood-gb-scripter
+Version: 3.22.5-0ubuntu1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 325
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.5-0ubuntu1_all.deb
+Size: 98102
+MD5sum: 8efcb7c720a7df890320827b98f775e3
+SHA1: 7e0a77078f986cc978171e4320ea37f8e499dc98
+SHA256: edfebca9aed01f039f360b2eb5543752ab5e4be616c527a4f8c6b8faed255426
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.5-1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 325
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.5-1_all.deb
+Size: 98090
+MD5sum: 24ac2672a6a6349849aaac346a73edd7
+SHA1: a537ab93c283f8a595f1167595558354b27d04ab
+SHA256: 3ee5029b69f7e52e629fd39729cb6932123c707df4250c73cb32e6e8475275bf
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
 Package: westwood-sharedmem
 Version: 3.19.2-1
 Architecture: all
