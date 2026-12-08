@@ -2,19 +2,19 @@ Format: 1.0
 Source: gsh
 Binary: gsh
 Architecture: all source
-Version: 1.8.5-12
+Version: 1.8.5-13
 Checksums-Md5:
- 7a264573fd8ac614012cefa1e6f7e990 1728 gsh_1.8.5-12.dsc
- cf1ec52d3bbf87982ad6d7e8dfa5d90a 1545764 gsh_1.8.5-12_all.deb
+ d16ee1b841a66214da21c1a2a9828de7 1728 gsh_1.8.5-13.dsc
+ 31087a3f3ce249847aec0f0ec648dbf3 1550862 gsh_1.8.5-13_all.deb
 Checksums-Sha1:
- 3ff46409ee9a4842691b377272c2fb57706c7bab 1728 gsh_1.8.5-12.dsc
- a85b4cec2d6ebb11a69d3b0435f483469d12d1e7 1545764 gsh_1.8.5-12_all.deb
+ 48c7834c623e55c634d6b9f9e37f31a945d8eda7 1728 gsh_1.8.5-13.dsc
+ 20bbca79acc07f34421897090573d0918b4f7fe2 1550862 gsh_1.8.5-13_all.deb
 Checksums-Sha256:
- 2bcb8cfbb935386c06298e563fdc869862b9085b8867c13e8ed83271e3b5f254 1728 gsh_1.8.5-12.dsc
- a18d2d76d3bce8563c45d3ac51869604898b12497feb33053192b743afb58efc 1545764 gsh_1.8.5-12_all.deb
+ 81a5245e3b3d48fdb853bf1269659ae07b8959c76dcdddd12e2e460e0ad6b099 1728 gsh_1.8.5-13.dsc
+ 9f34d7fd01bb6f4092fb2466ed76a9e5674674ac7ad07287c27f2628933ad88b 1550862 gsh_1.8.5-13_all.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Thu, 03 Dec 2026 11:49:05 -0800
+Build-Date: Mon, 07 Dec 2026 16:07:30 -0800
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-libraries
@@ -144,7 +144,7 @@ Installed-Build-Depends:
  libgssapi-krb5-2 (= 1.20.1-6ubuntu2.12),
  libhogweed6t64 (= 3.9.1-2.2build1.1),
  libhwasan0 (= 16-20260315-1ubuntu1~24~ppa1),
- libicu74 (= 74.2-1ubuntu3.2),
+ libicu74 (= 74.2-1ubuntu3.3),
  libidn2-0 (= 2.3.7-2build1.1),
  libisl23 (= 0.26-3build1.1),
  libitm1 (= 16-20260315-1ubuntu1~24~ppa1),
@@ -204,8 +204,8 @@ Installed-Build-Depends:
  libunistring5 (= 1.1-2build1.1),
  libuuid1 (= 2.39.3-9ubuntu6.7),
  libxml2 (= 2.9.14+dfsg-1.3ubuntu3.10),
- libzstd1 (= 1.5.5+dfsg2-2build1.1),
- linux-libc-dev (= 6.8.0-151.151),
+ libzstd1 (= 1.5.5+dfsg2-2ubuntu0.1),
+ linux-libc-dev (= 6.8.0-155.155),
  login (= 1:4.13+dfsg1-4ubuntu3.2),
  lto-disabled-list (= 47),
  m4 (= 1.4.19-4build1),
@@ -244,4 +244,4 @@ Environment:
  LC_PAPER="en_US.UTF-8"
  LC_TELEPHONE="en_US.UTF-8"
  LC_TIME="en_US.UTF-8"
- SOURCE_DATE_EPOCH="1796299200"
+ SOURCE_DATE_EPOCH="1796644800"
