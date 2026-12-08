@@ -527,16 +527,16 @@ Description: SharedMem is a library to enable shared memory between tasks and...
  This is a Gambas component written in Gambas.
 
 Package: gsh
-Version: 1.8.5-0ubuntu13
+Version: 1.8.5-0ubuntu14
 Architecture: all
 Maintainer: Brian G <justlostintime@gmail.com>
-Installed-Size: 4739
+Installed-Size: 4740
 Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
-Filename: ./gsh_1.8.5-0ubuntu13_all.deb
-Size: 1550926
-MD5sum: 90a9d8726112bbe5f86562026d529142
-SHA1: ee6296b2f732a7b66ced72f7298fc8143358f657
-SHA256: e763f1d1d8d7e9a5b51263e33059e9f830ad9e2b336d5f1fd93edec689cec862
+Filename: ./gsh_1.8.5-0ubuntu14_all.deb
+Size: 1551390
+MD5sum: 0dd4846b8f2136c157af29f29fa77937
+SHA1: 2b058df106b3a532cef276a7b2e089ee38a0422a
+SHA256: 7637d887c77f187b00f5e1657ea54385d8c5ea3fdb0ce5635c0181afcd3d6191
 Section: contrib/shells
 Priority: optional
 Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
@@ -544,16 +544,16 @@ Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
  This program is written in Gambas.
 
 Package: gsh
-Version: 1.8.5-13
+Version: 1.8.5-14
 Architecture: all
 Maintainer: Brian G <justlostintime@gmail.com>
-Installed-Size: 4739
+Installed-Size: 4740
 Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
-Filename: ./gsh_1.8.5-13_all.deb
-Size: 1550862
-MD5sum: 31087a3f3ce249847aec0f0ec648dbf3
-SHA1: 20bbca79acc07f34421897090573d0918b4f7fe2
-SHA256: 9f34d7fd01bb6f4092fb2466ed76a9e5674674ac7ad07287c27f2628933ad88b
+Filename: ./gsh_1.8.5-14_all.deb
+Size: 1551378
+MD5sum: c4a53a9e4c970c9ba2756fd408a8f185
+SHA1: 3399393f43014e859a82ba1366b11839d1ecb839
+SHA256: 6223a0654c2795e324230e95c5c8ca1466de6d159434020a69afc87e123a0e2b
 Section: contrib/shells
 Priority: optional
 Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
@@ -745,6 +745,40 @@ Description: Scripter Component, execute scripts and load script based plugins
  Scripter Component, execute scripts and load script based plugins
  This is a Gambas library.
 
+Package: westwood-gb-scripter
+Version: 3.22.6-0ubuntu1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 326
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.6-0ubuntu1_all.deb
+Size: 98472
+MD5sum: 7513913842d1839401db8848f0ea1109
+SHA1: 3d73cea1347bdba0b9e7ea14e81e2ccb1947bbd4
+SHA256: 212fd1f267b25df2a1e0a579a56ac143a9699ed0e517d8fe6aa4461bfa42a0e7
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.6-1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 326
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.6-1_all.deb
+Size: 98456
+MD5sum: dbec21eb18c1dc570b79daece03cc23b
+SHA1: d5df53550fbe9cecfc4f1fb7394993a18cef9a42
+SHA256: 4de4f5ebfa3e9fb12033860957fb305f01d1f8020d9a4134ba15ed627024fa2d
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
 Package: westwood-sharedmem
 Version: 3.19.2-1
 Architecture: all
@@ -832,6 +866,58 @@ Size: 134684
 MD5sum: a179bd8ae9419aae2d7f2335de209736
 SHA1: bfdbbd7156aca9a64411295bf7ad06d89f73a95d
 SHA256: 3e7e58e6a65d304620251d69641a3fc5b51245dbea2e96e0f4a01328d89d7b9a
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 3.19.3 Drops ShmMem as it has moved to a seperate repository
+ justlostintime/shmmem.
+ Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.25.0-0ubuntu1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 478
+Depends: gambas3-runtime (>= 3.22), gambas3-runtime (<< 3.99.0), gambas3-gb-highlight (>= 3.22), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-image (>= 3.22), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.22), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.22), gambas3-gb-signal (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.25.0-0ubuntu1_all.deb
+Size: 134640
+MD5sum: 9677cf3fd15197ae5b93aa35c94f133b
+SHA1: 4cd3ca528f6b06380cc352e6b37b940cc9f2da8c
+SHA256: 7d9369cc178521787e4e6437fa2b8348df5c9e5a5f7799ee9b30d3f598aaabe9
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 3.19.3 Drops ShmMem as it has moved to a seperate repository
+ justlostintime/shmmem.
+ Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.25.0-1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 478
+Depends: gambas3-runtime (>= 3.22), gambas3-runtime (<< 3.99.0), gambas3-gb-highlight (>= 3.22), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-image (>= 3.22), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.22), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.22), gambas3-gb-signal (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.25.0-1_all.deb
+Size: 134620
+MD5sum: 8d7de4fe04e8df425c623f9776fc1d4c
+SHA1: f8be731f9ef20448b1d7ea8a24ae0b50eaa07b31
+SHA256: 7614eec2c4aeb0aa5a065ea275bac8196a3d76c1e29a77c698f8f8542c5763c4
 Section: contrib/libs
 Priority: optional
 Description: SharedMem is a library to enable shared memory between tasks and...

@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Tue, 08 Dec 2026 12:00:00 +0000
+Source: gsh
+Binary: gsh
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.8.5-0ubuntu14
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh        - Gambas interactive shell/scripter Advanced Replacement for sh/bas
+Changes:
+ gsh (1.8.5-0ubuntu14) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1:
+ 0128a53efa4b1bfdd7372cf3e693df2fb25b1ac7 1756 gsh_1.8.5-0ubuntu14.dsc
+ c2eba0561a0dbf7512493aed94ad48b5f30c3fa5 13431 gsh_1.8.5-0ubuntu14.diff.gz
+ 2b058df106b3a532cef276a7b2e089ee38a0422a 1551390 gsh_1.8.5-0ubuntu14_all.deb
+ 31b7196d22560fc00103f16dce811badad7d2f0a 9163 gsh_1.8.5-0ubuntu14_amd64.buildinfo
+Checksums-Sha256:
+ 3dcc14c529f84df4b0323fdfdcf5e67d82c69c74ca10f7560ba0057fce5cc798 1756 gsh_1.8.5-0ubuntu14.dsc
+ 81518903c98637e5cfc230729078729fe10a33f3ebd111f496f80431b1e53b95 13431 gsh_1.8.5-0ubuntu14.diff.gz
+ 7637d887c77f187b00f5e1657ea54385d8c5ea3fdb0ce5635c0181afcd3d6191 1551390 gsh_1.8.5-0ubuntu14_all.deb
+ 844ec9c34b20ffc4d6ff82efa291a21ce051f2a713b4949cc75dae364bf70b17 9163 gsh_1.8.5-0ubuntu14_amd64.buildinfo
+Files:
+ 80e57ed8e94df2e4b159764490361044 1756 contrib/shells optional gsh_1.8.5-0ubuntu14.dsc
+ b8981a2edb436298fd0d9c43752dcbd8 13431 contrib/shells optional gsh_1.8.5-0ubuntu14.diff.gz
+ 0dd4846b8f2136c157af29f29fa77937 1551390 contrib/shells optional gsh_1.8.5-0ubuntu14_all.deb
+ 372739f37dbce3c907caf9e18a5b1062 9163 contrib/shells optional gsh_1.8.5-0ubuntu14_amd64.buildinfo
