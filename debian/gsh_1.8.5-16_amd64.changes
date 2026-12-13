@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Tue, 08 Dec 2026 12:00:00 +0000
+Source: gsh
+Binary: gsh
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.8.5-16
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh        - Gambas interactive shell/scripter Advanced Replacement for sh/bas
+Changes:
+ gsh (1.8.5-16) unstable; urgency=low
+ .
+   * Include the updated shmmem memory manager
+Checksums-Sha1:
+ a7c12ae4aaf3c3ed5b4f271c18d751d76b4a09a5 1728 gsh_1.8.5-16.dsc
+ 7a0b55460f69530a8131aeeaf9737ae2026f2381 13758 gsh_1.8.5-16.diff.gz
+ 5448de0cfab3197669364237dbde3dbd998041f4 1553152 gsh_1.8.5-16_all.deb
+ 9ac244f352a7addf3c360ef03e8c0e3f71b344ec 9114 gsh_1.8.5-16_amd64.buildinfo
+Checksums-Sha256:
+ 6cf60470e59b40af80fedf74f8098c066d920a5b97ae6c48b1c1d2b9228223b2 1728 gsh_1.8.5-16.dsc
+ 4e5ba7275ea65489f5aa10c362a5873f9a83b6f6f6b59174e3aa21a1f485b188 13758 gsh_1.8.5-16.diff.gz
+ 46851fbf4b90ce53154e47f20b8f544d3874addcc8c6413aa75ac9528c66d155 1553152 gsh_1.8.5-16_all.deb
+ 5ec8cb9e923f1fcba831c3b134e604aeb3847978c72cac698190ada0ccfb908d 9114 gsh_1.8.5-16_amd64.buildinfo
+Files:
+ 3da293ab3ee697c73ad001bd53fdaee2 1728 contrib/shells optional gsh_1.8.5-16.dsc
+ 7f97f23ca6a9cbeb1390ab1fa2bcd911 13758 contrib/shells optional gsh_1.8.5-16.diff.gz
+ 54bdda1955eeb7b367bfaeb2317f87ab 1553152 contrib/shells optional gsh_1.8.5-16_all.deb
+ b8d66c9ab5a3e538548cce86d5ee0882 9114 contrib/shells optional gsh_1.8.5-16_amd64.buildinfo

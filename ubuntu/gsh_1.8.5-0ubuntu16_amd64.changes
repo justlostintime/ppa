@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Tue, 08 Dec 2026 12:00:00 +0000
+Source: gsh
+Binary: gsh
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.8.5-0ubuntu16
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh        - Gambas interactive shell/scripter Advanced Replacement for sh/bas
+Changes:
+ gsh (1.8.5-0ubuntu16) unstable; urgency=low
+ .
+   * Include the updated shmmem memory manager
+Checksums-Sha1:
+ 20d1ae1227f27543ca58fbbe1e61285f4ce310fc 1756 gsh_1.8.5-0ubuntu16.dsc
+ a8b4fb3cc88d0419fe11e33088b80782c0f73502 13847 gsh_1.8.5-0ubuntu16.diff.gz
+ 4ea25db26c9b6c07008c6ffbd0654cd884d66f13 1553222 gsh_1.8.5-0ubuntu16_all.deb
+ 8234ebbaa4a52bab452a2f1117155c27afc41b53 9163 gsh_1.8.5-0ubuntu16_amd64.buildinfo
+Checksums-Sha256:
+ 83fb8cb9eb00ae99e76a689cb7bf03317f33db81e19e6e67fd3e4fe5ae63a7a1 1756 gsh_1.8.5-0ubuntu16.dsc
+ 32590419a743d2b7c510f8eeacc6cd5fa8d51d0cf94e964ede98f6f3c78c6d0c 13847 gsh_1.8.5-0ubuntu16.diff.gz
+ eb09355889f296520d149681c13d99f87076a8a08024c44be9ad531e7a325a3b 1553222 gsh_1.8.5-0ubuntu16_all.deb
+ c14f33d3e522be573a14dba94fdd0138b2aefc9465f8f62deaa17e7c3afd34a6 9163 gsh_1.8.5-0ubuntu16_amd64.buildinfo
+Files:
+ c450c775f03f85c400c3e03c0051e457 1756 contrib/shells optional gsh_1.8.5-0ubuntu16.dsc
+ e7987735dbb5efdf4257a89210c98ff4 13847 contrib/shells optional gsh_1.8.5-0ubuntu16.diff.gz
+ ffd6671474014357f6f28f1bdb97fba1 1553222 contrib/shells optional gsh_1.8.5-0ubuntu16_all.deb
+ 0fce2f4a0ab3046cd13dfef21a51aa26 9163 contrib/shells optional gsh_1.8.5-0ubuntu16_amd64.buildinfo
