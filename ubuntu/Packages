@@ -1,0 +1,1764 @@
+Package: brainf--k
+Version: 1.3.4-0ubuntu1
+Architecture: all
+Maintainer: Brian G <justlostintime@gmail.com>
+Installed-Size: 2412
+Depends: gambas3-runtime (>= 3.20), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.20), gambas3-gb-args (<< 3.99.0), gambas3-gb-form (>= 3.20), gambas3-gb-form (<< 3.99.0), gambas3-gb-form-dialog (>= 3.20), gambas3-gb-form-dialog (<< 3.99.0), gambas3-gb-form-editor (>= 3.20), gambas3-gb-form-editor (<< 3.99.0), gambas3-gb-form-mdi (>= 3.20), gambas3-gb-form-mdi (<< 3.99.0), gambas3-gb-form-print (>= 3.20), gambas3-gb-form-print (<< 3.99.0), gambas3-gb-form-stock (>= 3.20), gambas3-gb-form-stock (<< 3.99.0), gambas3-gb-form-terminal (>= 3.20), gambas3-gb-form-terminal (<< 3.99.0), gambas3-gb-highlight (>= 3.20), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-image (>= 3.20), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.20), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-settings (>= 3.20), gambas3-gb-settings (<< 3.99.0), gambas3-gb-term (>= 3.20), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.20), gambas3-gb-util (<< 3.99.0)
+Filename: ./brainf--k_1.3.4-0ubuntu1_all.deb
+Size: 134002
+MD5sum: 8fea28bbc5c40ac0af531f37f232dbc0
+SHA1: ae133b503b45a8ee805700636621941915aab0e1
+SHA256: 235b042395b44b3eae9d05d222010ad2b2d1bb3854dc8dcb0d64f9c49332fac7
+Section: contrib/interpreters
+Priority: optional
+Description: An implementation and examples of the very simple Brain F__K int...
+ An implementation and examples of the very simple Brain F__K interpreter
+ Also implements a JIT translator/compiler output for Gambas, BF Pcode, Python,
+ C, X86 Asm, Rust and Golang
+  binary programs with a simple Optimizer for Pcode before real code generation.
+ Added A Pcode interpreter to directly execute the Pcode generated from the BF
+ source code.
+ Updated Rust to run faster with release parm. Updated Gambas for programs
+ larger that 32K words of program
+  to allow to run correctly. Added Ability to pre load cell values
+ Updated to allow Gambas scripts to run with jit or not
+ Funny observation:  rust binary runs close to speed of gambas jit .....
+ Removed special rust -z options, so can use standard rust not nightly builds.
+ Added a copy button to each source code page.
+ Updated to use the current term package for rust : golang-golang-x-term-dev
+ package
+ Added seperate ternial window pop up for rust builds. They can Take 5-10
+ minutes or more. Allows user to run the other binaries and scripts while
+ waiting for rust build to complete.
+ Updated to correctly echo char in some binaries, correct display resize
+ Added rust source generation and build process.. So very very slow!
+ Updated Asm and C generated code improving Keyboard handling.
+ added Tic Tac Toe game. Python Code gen bug fix.
+ Each binary/script may be executed from the coresponding source code page.
+ The c source is built using the gcc compiler and the ASM source is built using
+ the fasm fast asembler
+ Be sure to have these installed before you try to Build/run the corresponding
+ Binaries
+ Includes Examples of
+ Calc pi, calculator, mandelbrot, fibonacci, etc all written in BF
+ Fix Python source code generation to correctly build getchar()
+ This program is written in Gambas.
+
+Package: em6502
+Version: 1.2.7-10
+Architecture: all
+Maintainer: Justlostintime <justlostintime@gmail.com>
+Installed-Size: 18840
+Depends: gambas3-runtime (>= 3.18), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.18), gambas3-gb-args (<< 3.99.0), gambas3-gb-image (>= 3.18), gambas3-gb-image (<< 3.99.0), gambas3-gb-form (>= 3.18), gambas3-gb-form (<< 3.99.0), gambas3-gb-desktop (>= 3.18), gambas3-gb-desktop (<< 3.99.0), gambas3-gb-form-dialog (>= 3.18), gambas3-gb-form-dialog (<< 3.99.0), gambas3-gb-util (>= 3.18), gambas3-gb-util (<< 3.99.0), gambas3-gb-pcre (>= 3.18), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-highlight (>= 3.18), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-form-editor (>= 3.18), gambas3-gb-form-editor (<< 3.99.0), gambas3-gb-form-htmlview (>= 3.18), gambas3-gb-form-htmlview (<< 3.99.0), gambas3-gb-settings (>= 3.18), gambas3-gb-settings (<< 3.99.0), gambas3-gb-term (>= 3.18), gambas3-gb-term (<< 3.99.0), gambas3-gb-form-terminal (>= 3.18), gambas3-gb-form-terminal (<< 3.99.0), gambas3-gb-signal (>= 3.18), gambas3-gb-signal (<< 3.99.0)
+Filename: ./em6502_1.2.7-10_all.deb
+Size: 8734582
+MD5sum: f398e3a9a30f7c99be3341592e4bfbc0
+SHA1: 1b3b095e988a3d9bde6fe8961947671bd13cef93
+SHA256: c6420dd393634e5a7e6980a74480d4ba1c3cbbe7c4f535f8e374676419f091fa
+Section: contrib/interpreters
+Priority: optional
+Description: A fairly complete 6502/65C02 development environment with some s...
+ A fairly complete 6502/65C02 development environment with some sample computer
+ configurations. Written entirely in Gambas.
+ Using the JIT it runs at about simulated 3-4mhz. Not too bad!
+ SEE https://github.com/justlostintime/em6502/wiki
+ For Documentation/Help
+ V1.2.7
+ Many Speed improvement in emulator
+ Many fixes in the concurrent tiny basic included with the project
+ v1.2.5
+ New Added description field to Computer definitions
+ New allow to edit memory values from WATCH window
+ Bug fixes and speed ups
+ Re added original tiny basic v0.5, with concurrent tiny basic
+ v1.2.4
+ Many bug fixes and enhancement see git repository for details
+ Added console computer definition runs in any terminal
+     running ctmon65 and tiny concurrent basic
+ Added badge6502 emulation for 6502 badge by
+     Hardware design by Lee Hart
+     Software design by Daryl Rictor
+     The 6502 40th Anniversary Computer Badge
+     http://www.sunrise-ev.com/6502.htm
+ v1.2.2
+ many emulator fixes, some speed ups
+ Added cc65 compliler interrface and libraries for ctmon65
+ Added example c programs
+ The tiny basic included in this project will run on the kim1 or ct65, it
+ supports, IRQ handlers written in Basic. It allows mutiple Tasks to be spawned
+ in your basic program. More fun.
+ v1.2.1
+ LT release.
+ v1.1.22
+  Bug fixes
+ V1.1.20
+  Updated MYTB to tokenize and compile  line addresses... startrek, and
+ adventure now work  great, have fun!
+  mytb is 60% faster
+ Added ability to debug 6502 apps using source code debugger, uses .lst file as
+ the source file. May open as many files as binary apps loaded. Just double
+ click the .sym entry on the screen.
+ Added ability to debug using souce code listing, with multiple binary sources.
+ V1.1.16
+ Many bug fixes and fun stuff see em6502 wiki
+ V1.1.14
+ Many bug fixes, spedd improvements, added Watch window
+ TinyBasic is now Concurrent Basic, full ipc/task management
+ V1.1.12
+ Updated to multi task Basic language OS
+ Improved em IDE to handle Upper lower case symbols correctly
+ Numerous bug fixes
+ V1.1.11
+ Updated Memory mapping improves speed by 20%
+ Update Tinybasic IL manages Tasks natively.
+  Updated documentation for supported computer emulations
+     and devices.
+ V1.1.9
+ Fixed issues with lda abs,X instruction
+ updated Tiny Basic to be fully able to run up to 10 tasks at a time, return
+ stack limited to 16 levels
+ V1.1.8
+ Actually include 100doors
+ updated Tiny Basic to support 1) array of variables, 2) added task management
+ and support
+ Fix 6502 ROL instruction
+ V1.1.7
+ Fix 6502 test and set bit instruction, added a tunnels and traps game
+ Add function to tiny basic, multi line : , read text char to Variable
+ Cleanup Error handling and create verbosity switch to command line
+ Fixed SEi instruction
+ v1.1.6
+ updated tiny basic to support IRQ handlers written in basic
+ updated PIA device to support realtime clock and irq timer
+ added sample programs for clock and irq handler implementation
+ Fixed update/create of intial files... was failing on first time create of
+ root(6502) directory
+ Update Such that new devices and Computer Defs are created upon new release
+ without having to do a -d to update everything.
+ Added New Device:  MMU Memory Management unit.
+ Added more help/ better error messages.
+ Update to work with new Wait implementation.
+ Update to include 65C02 instructions,xa assembler into ~/asm directory
+ Updated fo fix exit in fmain, when stoping or stepping from debugger screen.
+ Updated name to em6502, to Match github source
+ I am continually amazed by the power and flexibility of Gambas3 Created by
+ Benoît Minisini.
+ Updated the Update process, More automatic
+ Updated Device set with MMU memory management unit implementation
+ Updated use the -d option to replace  your ~/6502 root directory content with
+ latest information.
+ Updated to provide cli interface example  '6502 -c Default' will start the
+ default computer configuration.
+ Updated to provide instruction level profiling, look under debug menu.
+ Updated to improve device halt and cpu halt, added big reset button device.
+ Improved the Basic device example.
+ This was a little hobby project, and a lot of fun writing 6502 programs and
+ getting some of the old tiny basic... yes more basic, running again. quite a
+ few are included are part of the project.
+ Have fun exploring the nostalgia of the  70's again...
+ This requires the latest development copy of gambas, or 3.17 which ever comes
+ first!
+ V1.1.8
+ Updated to better handle device, and user NMI,IRQ,RESET requests
+ This program is written in Gambas.
+
+Package: gambas3-gb-scripter
+Version: 3.16.90-0ubuntu1
+Architecture: all
+Maintainer: Gambas Team <g4mba5@gmail.com>
+Installed-Size: 317
+Depends: gambas3-runtime (>= 3.15), gambas3-runtime (<< 3.99.0), gambas3-gb-eval-highlight (>= 3.15), gambas3-gb-eval-highlight (<< 3.99.0), gambas3-gb-xml (>= 3.15), gambas3-gb-xml (<< 3.99.0), gambas3-gb-util (>= 3.15), gambas3-gb-util (<< 3.99.0)
+Filename: ./gambas3-gb-scripter_3.16.90-0ubuntu1_all.deb
+Size: 72440
+MD5sum: b2c2db55355f128c82b81d5ce956ab6f
+SHA1: 95cdb972214acf4726566a24950cb8a5abaf1f81
+SHA256: 7f3cdf74c0b4fb31cbfb3137a0c75da95d13235314224825b2e7ff729dc095ed
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-gb-scripter
+Version: 3.16.90-1
+Architecture: all
+Maintainer: Gambas Team <g4mba5@gmail.com>
+Installed-Size: 317
+Depends: gambas3-runtime (>= 3.15), gambas3-runtime (<< 3.99.0), gambas3-gb-eval-highlight (>= 3.15), gambas3-gb-eval-highlight (<< 3.99.0), gambas3-gb-xml (>= 3.15), gambas3-gb-xml (<< 3.99.0), gambas3-gb-util (>= 3.15), gambas3-gb-util (<< 3.99.0)
+Filename: ./gambas3-gb-scripter_3.16.90-1_all.deb
+Size: 72436
+MD5sum: 52bae0cc82e900a616459671f969d3d9
+SHA1: 26b1a98d7f11f9e4b6640e882e19be6b5ef3886c
+SHA256: 018a603cf9f35371a8238aaea1f7e8b319834b35158edfdf8d9a3532ba98f0c4
+Section: contrib/devel
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-gb-scripter
+Version: 3.17.0-0ubuntu1
+Architecture: all
+Maintainer: Gambas Team <g4mba5@gmail.com>
+Installed-Size: 350
+Depends: gambas3-runtime (>= 3.15), gambas3-runtime (<< 3.99.0), gambas3-gb-eval-highlight (>= 3.15), gambas3-gb-eval-highlight (<< 3.99.0), gambas3-gb-xml (>= 3.15), gambas3-gb-xml (<< 3.99.0), gambas3-gb-util (>= 3.15), gambas3-gb-util (<< 3.99.0)
+Filename: ./gambas3-gb-scripter_3.17.0-0ubuntu1_all.deb
+Size: 82928
+MD5sum: 8adf018c984b98332f88d6e5164aa5be
+SHA1: 49c70a7ed5588a06ff9d55bf85f4454c982316d9
+SHA256: 5be6a8b58f6afe2a1d9a7576929047dd89f099a80739d402c16ebb2546927f66
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-gb-scripter
+Version: 3.18.1-0ubuntu4
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 351
+Depends: gambas3-runtime (>= 3.18), gambas3-runtime (<< 3.99.0), gambas3-gb-eval-highlight (>= 3.18), gambas3-gb-eval-highlight (<< 3.99.0), gambas3-gb-xml (>= 3.18), gambas3-gb-xml (<< 3.99.0), gambas3-gb-util (>= 3.18), gambas3-gb-util (<< 3.99.0)
+Filename: ./gambas3-westwood-gb-scripter_3.18.1-0ubuntu4_all.deb
+Size: 83500
+MD5sum: 30b8d8ca7d7f0de5e440299181e55fe2
+SHA1: 697602a2464d7b0d45d595a47fd3c138a71aa943
+SHA256: 4e5ffa4516718ee34b561586a18de94915c6a99c35e2599810fb505df823c4f0
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-gb-scripter
+Version: 3.18.1-4
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 351
+Depends: gambas3-runtime (>= 3.18), gambas3-runtime (<< 3.99.0), gambas3-gb-eval-highlight (>= 3.18), gambas3-gb-eval-highlight (<< 3.99.0), gambas3-gb-xml (>= 3.18), gambas3-gb-xml (<< 3.99.0), gambas3-gb-util (>= 3.18), gambas3-gb-util (<< 3.99.0)
+Filename: ./gambas3-westwood-gb-scripter_3.18.1-4_all.deb
+Size: 83488
+MD5sum: 5bf659650a2b4169c6af54f57048626a
+SHA1: ac1cec4684fc3a765a42a2fce38044afe94c30ae
+SHA256: 2eae1e7810760608bbf2d45db820b4b669e3f0515313b36eb53b9653cbaf00b7
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.14.9-27
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 363
+Depends: gambas3-runtime (>= 3.14), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.14.9-27_all.deb
+Size: 82744
+MD5sum: ba9c7469e600cc5fc125933cc3d0ce82
+SHA1: f0334657a39365b51326f76d7abe54d6af96d336
+SHA256: 3dd1cfe13b380671274055e032d52a092d839617a7511b6649aa787bfb24c733
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.15.3-0ubuntu38
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 334
+Depends: gambas3-runtime (>= 3.15), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.15.3-0ubuntu38_all.deb
+Size: 76572
+MD5sum: 99d01888709e8ef816d21c74ba338df0
+SHA1: 25cd05d1f1d26ac3395bd85d6bb76c4efc279e25
+SHA256: 5f2224c651d0195e5b24ea102f8b09a9e1968ae36f1eedf87a7100a5affc4178
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.15.3-38
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 334
+Depends: gambas3-runtime (>= 3.15), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.15.3-38_all.deb
+Size: 76552
+MD5sum: 96cd3ded2ae661be187ffe1668fab724
+SHA1: 4323f0bf2b42dc2740c9d6e0d9aed7e99de977ec
+SHA256: 34427908e92b97f3864586d1f36279652ce56ecc9a175391c4aeb592a80dac80
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.17.0-0ubuntu39
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 499
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.17.0-0ubuntu39_all.deb
+Size: 118572
+MD5sum: 38377aead55414c2bc7c5f2ea67c6164
+SHA1: b8f19148f35adcbccc293dcfdb645153e46797a5
+SHA256: b7e0b72e968e1bd48724024f02d27f1c9c7ab4203add016323d39b710e99ece1
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.17.0-39
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 499
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.17.0-39_all.deb
+Size: 118580
+MD5sum: 909e616dc5f6008efb2661b3611d33a6
+SHA1: 8d4e80197da00b876f1b2d59d6b472e7d177ed13
+SHA256: 0ce60cc3a02ae326d4d62815f8125b58169f3d4ef9cc8adb89df97b63ae80e46
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.17.1-0ubuntu40
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 499
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.17.1-0ubuntu40_all.deb
+Size: 118512
+MD5sum: 3138238621a914a173f54305b1e34839
+SHA1: b6803c7b0e55d49e4dc178afa0735ecb1b0ac539
+SHA256: 5b6a97a2ed194b928400c98520cf9f643a7e776fb83c0e602b5a94539586dae1
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.17.1-0ubuntu41
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 549
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.17.1-0ubuntu41_all.deb
+Size: 126432
+MD5sum: 013a3747f54fa3cab72ff511460641d5
+SHA1: 2dcdcdad62f02d9a522fe77c4b01d1ffba6c8b01
+SHA256: 701d453c0c9141705166a4e341e6e80d229556e472cb9148c3c80d6383ded98e
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.17.1          production quality
+ Version              ShmMem      release 3.17.1          Beta quality
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.17.1-40
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 499
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.17.1-40_all.deb
+Size: 118504
+MD5sum: 13fac1469033a0bea6fbb90d3c50347e
+SHA1: 6ac29d321053e1335741984b05b11823ce43995c
+SHA256: 05b0c4451976ebd20d74e9fd15e65be3e645d226c0844f70b8f0b4d86bee6b1d
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.17.1-41
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 549
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.17.1-41_all.deb
+Size: 126412
+MD5sum: 2c2b72a2032ff792a8f0f8eaf8006b7d
+SHA1: 8ccc35a59695a67a8c862e5e934042ec61c33bea
+SHA256: d8fc3931202b8d8d01a916c4501ce53a807d26619a3ba57d78b028617160f3cc
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.17.1          production quality
+ Version              ShmMem      release 3.17.1          Beta quality
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.18.1-0ubuntu43
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 577
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.18.1-0ubuntu43_all.deb
+Size: 133424
+MD5sum: 0669da55a09b98d85a6cedbc6525292e
+SHA1: 3bb503f6cd65e1e8165d3687ef7db715b82dbd77
+SHA256: 6e83d983ab40a923119eca2e635eed0ce459cf3bd70b7913ab3a993ed273f090
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Latest Version Beta 3.18.1
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.17.1          production quality
+ Version              ShmMem      release 3.17.1          Beta quality
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.18.1-43
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 577
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.18.1-43_all.deb
+Size: 133404
+MD5sum: b960ff65383a3aee445368fdd4462bd9
+SHA1: 7b6fdca7439f55d8d36df5449d6d346e115b5f29
+SHA256: 318dc3c891dd7b831d0b70cfab84ee5d2d5964337c58d530b5721b99daeb36f1
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Latest Version Beta 3.18.1
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.17.1          production quality
+ Version              ShmMem      release 3.17.1          Beta quality
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.18.3-1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 587
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.18.3-1_all.deb
+Size: 150112
+MD5sum: e913860d15ac59973e279fbd9f0fa849
+SHA1: 03cb6fb61c15cf8c2d33583984d73c94b3e41f86
+SHA256: 3166f2ff87d70e9a03871dfb0d00b832b385cf7820bd578f58a39846dc80e379
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Latest Version Beta 3.18.1
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas component written in Gambas.
+
+Package: gambas3-westwood-sharedmem
+Version: 3.19.1-9
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 609
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0)
+Filename: ./gambas3-westwood-sharedmem_3.19.1-9_all.deb
+Size: 155454
+MD5sum: eba263f5b7208a37e5c7061a6e357ce0
+SHA1: 11351bd5dd340e1b1b94f145c0c99dbb33e420ee
+SHA256: f98e630f557f13839684d07ca1d00adc9826e8739ab378ecff0f9237fa681803
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Latest Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas component written in Gambas.
+
+Package: gsh
+Version: 1.8.5-0ubuntu21
+Architecture: all
+Maintainer: Brian G <justlostintime@gmail.com>
+Installed-Size: 4737
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
+Filename: ./gsh_1.8.5-0ubuntu21_all.deb
+Size: 1549430
+MD5sum: 9e283cc8ee22c51f1a4024be82358556
+SHA1: 3660f3ce464ff0bac04c9e412c32f49670342b48
+SHA256: 0d53e93c18f17c309256beeddd0144863cec56c5083e5a4456fa0d4ce4e3ceea
+Section: contrib/shells
+Priority: optional
+Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
+ Gambas interactive shell/scripter Advanced Replacement for sh/bash
+ This program is written in Gambas.
+
+Package: gsh
+Version: 1.8.5-21
+Architecture: all
+Maintainer: Brian G <justlostintime@gmail.com>
+Installed-Size: 4737
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.21), gambas3-gb-args (<< 3.99.0), gambas3-gb-compress (>= 3.21), gambas3-gb-compress (<< 3.99.0), gambas3-gb-dbus (>= 3.21), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-net (>= 3.21), gambas3-gb-net (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.21), gambas3-gb-signal (<< 3.99.0), gambas3-gb-term (>= 3.21), gambas3-gb-term (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-util-web (>= 3.21), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-net-curl (>= 3.21), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-net-smtp (>= 3.21), gambas3-gb-net-smtp (<< 3.99.0), gambas3-gb-xml-html (>= 3.21), gambas3-gb-xml-html (<< 3.99.0), libreadline-dev, less, ca-certificates, gambas3-dev-tools
+Filename: ./gsh_1.8.5-21_all.deb
+Size: 1549220
+MD5sum: be47bcf8a09849f1be6359dd2028961b
+SHA1: 4bf32aff6b81d2035421151bb3314226aed5411a
+SHA256: 74390fbe6aefc6af268db2abc7152a30847b0d0eb7e61f35c900f2d3a3a2ab83
+Section: contrib/shells
+Priority: optional
+Description: Gambas interactive shell/scripter Advanced Replacement for sh/bash
+ Gambas interactive shell/scripter Advanced Replacement for sh/bash
+ This program is written in Gambas.
+
+Package: gsh-app-playground
+Version: 0.1.0
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 1676
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-form-terminal (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-xml (>= 3.22), curl, coreutils, util-linux, procps, libx11-6
+Filename: ./gsh-app-playground_0.1.0_all.deb
+Size: 317112
+MD5sum: 15e99dd3b3b3e3f0a9178a2a975fbd35
+SHA1: f7896fd8718ff60d0870e4aef5c6d028b861f296
+SHA256: 61b2d9dd8395137abe3fc48ff89a193d98f1d8bbea700709d288255dca75c171
+Section: devel
+Priority: optional
+Homepage: https://github.com/justlostintime/gambas-playground-examples
+Description: Gambas Playground: browse, change and run small Gambas programs
+ The 108 examples of the Gambas Playground, a website that is gone, most of them by Charlie Ogier: from A to Z or in
+ a suggested learning order, the code beside its result. Each can be changed, run and set back to the original. The
+ examples are fetched from the internet when they are opened, and kept.
+
+Package: gsh-app-playground
+Version: 0.1.1
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 1676
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-form-terminal (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-xml (>= 3.22), curl, coreutils, util-linux, procps, libx11-6
+Filename: ./gsh-app-playground_0.1.1_all.deb
+Size: 317216
+MD5sum: 6360612a98c0e1381abaa658f0a60af4
+SHA1: 6fec1dea97294a1016ced7099f34a9d3086fe7be
+SHA256: 431881c09e51482236700afa63d9d4aa50744f00909a88e46c41f77c3b39a0a6
+Section: devel
+Priority: optional
+Homepage: https://github.com/justlostintime/gambas-playground-examples
+Description: Gambas Playground: browse, change and run small Gambas programs
+ The 108 examples of the Gambas Playground, a website that is gone, most of them by Charlie Ogier: from A to Z or in
+ a suggested learning order, the code beside its result. Each can be changed, run and set back to the original. The
+ examples are fetched from the internet when they are opened, and kept.
+
+Package: gsh-app-playground
+Version: 0.1.2
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 1676
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-form-terminal (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-xml (>= 3.22), curl, coreutils, util-linux, procps, libx11-6
+Filename: ./gsh-app-playground_0.1.2_all.deb
+Size: 317392
+MD5sum: db93ca04861ef1ed5acec73ccfdfc8f7
+SHA1: 4983d67c7f3f82b9cfe45d88b58e67b4c9155e20
+SHA256: ac4a79abe6cb8c98342ebe36ea8e2864548f6d2b234c4dbfe119d604ec2820bf
+Section: devel
+Priority: optional
+Homepage: https://github.com/justlostintime/gambas-playground-examples
+Description: Gambas Playground: browse, change and run small Gambas programs
+ The 108 examples of the Gambas Playground, a website that is gone, most of them by Charlie Ogier: from A to Z or in
+ a suggested learning order, the code beside its result. Each can be changed, run and set back to the original. The
+ examples are fetched from the internet when they are opened, and kept.
+
+Package: gsh-desktop
+Version: 0.1.5
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3356
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils,
+ network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2,
+ libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.5_all.deb
+Size: 495892
+MD5sum: ce4d6e13c7ce7ecaa001a000fb01e936
+SHA1: cf991fdfb9ecb45e16a11dfe1bb7ff69ec141e99
+SHA256: fef4e496e98eb3819f44d58b990f66c4d8078b6aff25c0a1c46ec9bbf075857e
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.6
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3388
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils,
+ network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2,
+ libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.6_all.deb
+Size: 500840
+MD5sum: c9de842b3d10865f7d4a1036029838ec
+SHA1: 3a44bcec2ee6c54f9d25ab91da8f89f79fd43361
+SHA256: 92c9c3e7f0645266b8782f6a5a3bd69ba09389e181772127117025c098f03b32
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.7
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3424
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils,
+ network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2,
+ libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.7_all.deb
+Size: 503912
+MD5sum: 12449297637e8af15945a1d4f696e2d2
+SHA1: b54525b69ac6689ccd1b4b31a9e59ee5409cb2df
+SHA256: 675155fa45f853b572182d2499ca52ef55cb1a741c68963ed6e31b4306504d72
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3424
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils,
+ network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2,
+ libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8_all.deb
+Size: 503936
+MD5sum: 07a4bc30bbfb0c737a8da8abcd60098a
+SHA1: a9a4854161009c59e7bf5b879c943a954100c1b0
+SHA256: 868b8cdc44c8d3fea9499f1c0134d556a37c45db8c470a8116276016a10fb2fa
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.1
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3472
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils,
+ network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1,
+ libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.1_all.deb
+Size: 511472
+MD5sum: a159f0f44f245c952828def6e5b6159a
+SHA1: b51ea68dbd273796ed7f4dbb7cec92db998c0d1c
+SHA256: 2a384c9d655b0f6168026744685013f32261ea9dd9f766aeb1ced2f79572011d
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.10
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3552
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.10_all.deb
+Size: 531880
+MD5sum: b4b1cc1550ae0570696fcad4b913a2f4
+SHA1: b7c37c8d71643b5a25f7c494bf7391a77486e505
+SHA256: 11e13d098c02da6a6f9e3a033505dc0fcdff3ef4b92e6c6bccb98091a2f25517
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.11
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3552
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.11_all.deb
+Size: 531968
+MD5sum: b35dbc28c3ecc399cd8b99491a88f554
+SHA1: 0770b8369ec80fb4f4b3b667f2241282b35e61a5
+SHA256: 67c312875616e455e372763338706998cf3e9443f4da05d8b6034cbb169647ed
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.12
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4076
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.12_all.deb
+Size: 1069104
+MD5sum: 7d4d5cee9ff2a5c4c002abcd0672135d
+SHA1: 8bd0c5f13c1dc2aea4c003fc54c358857931baaf
+SHA256: 7a6bac8cda15b16ba10bcf25f7eae332647eed406b6b30c4ccea1c072cb07ec9
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.13
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4696
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.13_all.deb
+Size: 549676
+MD5sum: 4ce4f056827ea5c759a9b30a4eed90d2
+SHA1: 9a7c87febc293a65e02e114c654aff37af1c7565
+SHA256: 42e1cbd8f1a8a379e8bd6c3318e0610083da86ff546540df234290673c8bfb83
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.14
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4708
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.14_all.deb
+Size: 552604
+MD5sum: 7d92b09455178349a5d7b2021496a942
+SHA1: 915a611b4e0c0bff552948611e10e969c2da47a6
+SHA256: a91f1cb71a8235437051e89cd657530aa6ed09f0c0317d9f4f8cce63e670933e
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.15
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4708
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.15_all.deb
+Size: 552684
+MD5sum: 2eeb4fd679491093d9dba799062202c4
+SHA1: 559c5ff29497e0812a35761e39559a339dc89577
+SHA256: 4d2859b3a3af522ecd6962fac1392e3ea4df356504f9506475bfcbebe9339838
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.16
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4988
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.16_all.deb
+Size: 601420
+MD5sum: 88ba99030775f4a4c9b7a6af929fa875
+SHA1: 2328175b6d2060ea3abf13d506f26de791d1b3b1
+SHA256: ff0d442147671da3c9b76091048ba1843a76d8495611f51a468bc2b4e2bc9cdc
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.17
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4992
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.17_all.deb
+Size: 602440
+MD5sum: e8ccdbe731e474d3b6620ef532a0c7f3
+SHA1: 181defcbc35f0571199f35a64b2825766a66127f
+SHA256: 19938cf8016178d111db0e5ba5215bffb95dde08c072a3a927a99fe93e34507a
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.18
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4996
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.18_all.deb
+Size: 602552
+MD5sum: e93aa1e3ec2ef54a5167713bf5f4a373
+SHA1: 37a26becb8e2134ba8e830ae44060989e843f346
+SHA256: ecd85066cb863a11c73e3728b5572579e8b3ee1b7f8f5182277eab331636ac9d
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.19
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 4996
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.19_all.deb
+Size: 603108
+MD5sum: f610b6efb117ca731f13a1089bd7a9cb
+SHA1: c0a5fbeb5e224f2a97c4cb813dd2d6d9d98f3bd4
+SHA256: 37b53ca897b98ff3386863da60c167e2e7f31a070c4993ec022ae056821fa44d
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.2
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3496
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.2_all.deb
+Size: 516556
+MD5sum: 7ee7579d11ac511dd887f84100c0f807
+SHA1: e27241880f024c8cad0576bb6aa2090c2cf0bf16
+SHA256: da0a8144d21be41f091718ddad575b02f558d9c0d5d7114afddb076c637a85dc
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.20
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 5000
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.20_all.deb
+Size: 604232
+MD5sum: f0ef19b0251743785c4351732e956690
+SHA1: 1a16db3368cb78b2be4830e05fd9656668442f31
+SHA256: 233ce9a2db4aef8f8f86c2ff16e62d2de508d22b3d6a5f6b168f2433e92ecc3e
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.21
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 5000
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.21_all.deb
+Size: 604368
+MD5sum: 1fd1f7c284aca0f1b107d44e10b42f25
+SHA1: 237492d672ab55cb74c34fc5133706a0c5382589
+SHA256: a35ed9a3b99abbcb14621d0c729f4f679fde5ec020f431f3a5cd47f7895f1c1f
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.22
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 5080
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, libsecret-tools, xdg-user-dirs, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.22_all.deb
+Size: 619460
+MD5sum: bbdf3e236a8d24d780b5dfbf07501a11
+SHA1: c654b294a27dbacbeddaa6df1150377202a2e3ee
+SHA256: 0c18f711051f5eb1070d65f7ce05e613912e47fa0e67e256564d1332a0a053e7
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.23
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 5084
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, libsecret-tools, xdg-user-dirs, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Recommends: gsh-app-playground
+Filename: ./gsh-desktop_0.1.8.23_all.deb
+Size: 619996
+MD5sum: bc6f4d3504f6cf11f75915792b222f83
+SHA1: be9207a798562b7746df4bd4627749625e39dff8
+SHA256: d1b098090b5254b3b8825a4641d0bee1b1393ee594242a6046b65b857bca006c
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.24
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 5112
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, pkexec, util-linux, curl, libsecret-tools, xdg-user-dirs, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Recommends: gsh-app-playground
+Filename: ./gsh-desktop_0.1.8.24_all.deb
+Size: 624540
+MD5sum: 0743a6f7eafee17ba737c8ddc0c44fb6
+SHA1: ec9cb4c717b1829e250ee36c2ec25382390ce07d
+SHA256: c0f3743630d1040282219c163d9316aa56ecd16e81e576668d6e685decfe2362
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.25
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 5112
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), gambas3-gb-media (>= 3.22), gstreamer1.0-plugins-good, gstreamer1.0-libav, x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, pkexec, util-linux, curl, libsecret-tools, xdg-user-dirs, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Recommends: gsh-app-playground
+Filename: ./gsh-desktop_0.1.8.25_all.deb
+Size: 624612
+MD5sum: 6d50a13cfbfe11180616385ee287b3c3
+SHA1: 47e40d74b0428d8c73891b41cfba1420e53e18ad
+SHA256: 3e877b820534324cf8379e7c1fc0ed5fcb8bf1d6eecd8fca5d7965a6532f085a
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.3
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3508
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.3_all.deb
+Size: 521676
+MD5sum: a51578dbfc891d9b7dd169ba99948286
+SHA1: ceee6c7f60a149ef6fdf56a5785681390fa22a8d
+SHA256: e8940d104dd907272f38ad247ca440511291aac4f4cfeeb91072d2669ae6d750
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.4
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3508
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.4_all.deb
+Size: 521892
+MD5sum: 9fb64770cfb242852ac38c324f60544e
+SHA1: f6b5b6e716efc3d62ed27cb41109d2867e42b17c
+SHA256: c9b2a62be9d7f2a9e9f5352fbc16852cee59bc01689b6179bcaaa67162484e89
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.5
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3524
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.5_all.deb
+Size: 524424
+MD5sum: 043cef77d7073994d65fa7603d4b7ef7
+SHA1: 17a8721fb4026bfabae9ac0d190878cfb9f6359e
+SHA256: 011a000e2a5a7170a96aa370bb2887914a36599e44dda85a237e3e5efe62f551
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.6
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3528
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.6_all.deb
+Size: 524816
+MD5sum: 8caf62497567d9f6068e9a4f6f6d3b83
+SHA1: 60085ab4907f78af989064970cd026dbea47d1d7
+SHA256: 3a9179419936b3e6e566d46baeb72b7035d75653582caac6fd20f4cbedac7e43
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.7
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3528
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.7_all.deb
+Size: 525252
+MD5sum: 6164187c9d8fc20e8ce10f6f9b59508e
+SHA1: b2604d0be1530874fec0d107a59a64ce16f2b137
+SHA256: ba0b3923934db3c7b02a19eb16c4b7a47cd8ca4ac04607a4ed20000a35df3740
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.8
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3528
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.8_all.deb
+Size: 525868
+MD5sum: a00ec65b6cfc825e19398002bfdad401
+SHA1: 424f59bf5a8bfa6af1c5a89d4c85c8fa33469b55
+SHA256: f5b0929ebcc02661f64f3d07eccd7761e4b2930e4d0fda8492a0666d31e36738
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: gsh-desktop
+Version: 0.1.8.9
+Architecture: all
+Maintainer: Brian G <https://github.com/justlostintime>
+Installed-Size: 3528
+Depends: gsh (>= 1.8.5), gambas3-runtime (>= 3.22), gambas3-dev-tools (>= 3.22), gambas3-gb-gtk3 (>= 3.22), gambas3-gb-form (>= 3.22), gambas3-gb-form-editor (>= 3.22), gambas3-gb-desktop (>= 3.22), gambas3-gb-desktop-x11 (>= 3.22), gambas3-gb-settings (>= 3.22), gambas3-gb-dbus (>= 3.22), gambas3-gb-signal (>= 3.22), gambas3-gb-image (>= 3.22), gambas3-gb-image-io (>= 3.22), gambas3-gb-xml (>= 3.22), gambas3-gb-util-web (>= 3.22), gambas3-gb-inotify (>= 3.22), gambas3-gb-pcre (>= 3.22), gambas3-gb-highlight (>= 3.22), x11-xserver-utils, xinput, mesa-utils, dconf-cli, libglib2.0-bin, pulseaudio-utils, network-manager, udisks2, polkitd, util-linux, curl, systemd, picom, xsecurelock, libx11-6, libxft2, libxrandr2, libxcursor1, libxss1, libdbus-1-3, mate-desktop-common, marco-common, mate-settings-daemon-common, mate-control-center-common
+Filename: ./gsh-desktop_0.1.8.9_all.deb
+Size: 526256
+MD5sum: 056d9c0b52dadce0872c9ba56d8cc6ad
+SHA1: f7560b83949e7e12ce48bc1b1b6c23fbe51127e6
+SHA256: 5ea85677f0c95dc1b5f92d2fd80682921cf99fea456b8bf59d815074ea8ee842
+Section: x11
+Priority: optional
+Homepage: https://github.com/justlostintime/gsh_desktop
+Description: the gsh desktop: an X11 desktop written as gsh scripts
+ A whole desktop for X11, written in Gambas and run by gsh: its own session manager, window manager, panel,
+ applications menu, launcher, desktop icons, notifications, screensaver and lock, settings daemon, password box and
+ settings window. It is chosen as "gsh desktop" at the login screen; MATE stays as it is. MATE's settings schemas
+ hold its settings.
+
+Package: scriptbuilder
+Version: 2.2.1-0ubuntu2
+Architecture: all
+Maintainer: ScriptBuilder <scriptbuilder@westwoodsvcs.com>
+Installed-Size: 570
+Depends: gambas3-runtime (>= 3.12), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.12), gambas3-gb-args (<< 3.99.0), gambas3-gb-image (>= 3.12), gambas3-gb-image (<< 3.99.0), gambas3-gb-form (>= 3.12), gambas3-gb-form (<< 3.99.0), gambas3-gb-form-dialog (>= 3.12), gambas3-gb-form-dialog (<< 3.99.0), gambas3-gb-util (>= 3.12), gambas3-gb-util (<< 3.99.0), gambas3-gb-pcre (>= 3.12), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-highlight (>= 3.12), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-form-editor (>= 3.12), gambas3-gb-form-editor (<< 3.99.0), gambas3-gb-settings (>= 3.12), gambas3-gb-settings (<< 3.99.0), gambas3-gb-form-mdi (>= 3.12), gambas3-gb-form-mdi (<< 3.99.0), gambas3-gb-term (>= 3.12), gambas3-gb-term (<< 3.99.0), gambas3-gb-form-terminal (>= 3.12), gambas3-gb-form-terminal (<< 3.99.0), gambas3-gb-net (>= 3.12), gambas3-gb-net (<< 3.99.0), gambas3-gb-net-curl (>= 3.12), gambas3-gb-net-curl (<< 3.99.0), gambas3-gb-markdown (>= 3.12), gambas3-gb-markdown (<< 3.99.0), gambas3-gb-report2 (>= 3.12), gambas3-gb-report2 (<< 3.99.0), gambas3-gb-signal (>= 3.12), gambas3-gb-signal (<< 3.99.0), gambas3-gb-util-web (>= 3.12), gambas3-gb-util-web (<< 3.99.0)
+Filename: ./scriptbuilder_2.2.1-0ubuntu2_all.deb
+Size: 86342
+MD5sum: 2c0d83647118e1f71ad267138a60ae65
+SHA1: 02db62cb896e4178f86b3b934d0d6420a293cdee
+SHA256: 1c413a78cdd5d33508fe58943f9ecd0cf1830a8dd0643d048981519efaa8b08a
+Section: contrib/devel
+Priority: optional
+Description: Script Builder A simple editor to produce as output executable G...
+ Script Builder
+ A simple editor to produce as output executable Gambas3 scripts - .gbs
+ Requires Gambas >= 3.12 .. Tested with version 12,13,14,15.16,17,18,19,20
+ Include playground examples in the project as online playground closes
+ Update Translation french, greman,italian,jpanese,hindi,spanish...I tried
+ anyway!
+ Add Find, find next, find previous
+ Fix Debug summary report
+ Fix handling of 'use' in a property statement
+ Fix highlighter Issues
+ Fix screen resize issues
+ More Fixes for new gb.highlight class
+ Fixes to work with new gb.highlight
+ Fixes and language updates, works with qt and gtk now
+ Updated to work correctly on Rpi OS 64 bit and raspbian 32 bit
+ FIX Spanish translations
+ Add HINDI translation
+ Git support comming soon
+ Updated Execution templates
+ Bugfix Detection when script is executable as #!/usr/bin/env gbs3
+ Updated to use /usr/bin/env gbs3
+ Japanese Translation
+ Add Itialian Translation ... Sorry if it's not to good!
+ Removed wget and replaced with httpClient.download
+ Insert #! as required
+ Warn When saved file is not executable.
+ Add French Translation
+ Add German Translation
+ FIX  Updated to always keep an editor page open when exiting Playground or
+ Nibble pages
+ NEW change wget call to no longer produce log files in user directory
+ NEW Added double click on Playground and network Nibble examples to open in
+ editor
+          for execution.
+ NEW Add menu New sub menu for Simple and Graphic scripts
+ NEW Tool button now creates new simple script, no longer graphic script.
+ NEW Add tool bar, printing, fixed fonts, f5 for go
+ FIX   Updated to fix issues with transfer to Editor, added Nibble online library
+ FIX   Corrected Wget startup when app not started from terminal or gui
+ FIX   Corrected Documentation content
+ FIX   Updated to correctly Identify Charlie Ogier as Playground Example Authour
+ FIX   Updated so running examples  without first saving to a  file  works
+ correctly
+ NEW Added Gambas playground example access from gambas one
+ FIX   Updated New to put correct time and date in comment, gb.gui used now.
+ FIX   Updated Shell defaulted to csh, now tests if installed , if not resorts
+ to bash
+ FIX   Updated to fix screen issues and include DEBUG
+ FIX   Updated so that names with spaces work correctly and parameters are passed
+         correctly from the command line.
+ This program is written in Gambas.
+
+Package: westwood-gb-scripter
+Version: 3.19.2-1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 306
+Depends: gambas3-runtime (>= 3.18), gambas3-runtime (<< 3.99.0), gambas3-gb-highlight (>= 3.18), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-image (>= 3.18), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.18), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.18), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.18), gambas3-gb-xml (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.19.2-1_all.deb
+Size: 92404
+MD5sum: 963a576027f4f5149af38e0548840e8c
+SHA1: 5cf45d148e8810d7616219c3cba1c154ee117fd0
+SHA256: ffb265fa86990677565e8261812fbf44a8665b44dbc5905ed0ed17785065909c
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.3-0ubuntu1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 322
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.3-0ubuntu1_all.deb
+Size: 97112
+MD5sum: 5b14cf596c911bcf538975cdf24d4f4c
+SHA1: 09a98a9dbe796754ee76bcad45ecc42072ead0df
+SHA256: 85cdfa68b2049bd698d8be817f94e0879413ab76401f4993fde1bc2d9ea201c7
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.3-1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 322
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.3-1_all.deb
+Size: 97100
+MD5sum: 84c37f7eff8e36d97ee0faf0062e4ada
+SHA1: f5c6c16e0920952b3f50b44ee38a2e0e5220a054
+SHA256: 6a4be3aa3808e43aba025aed26bec41f3a8feffaf4f5d75671f911ee0fa54ab9
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.4-0ubuntu1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 325
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.4-0ubuntu1_all.deb
+Size: 98074
+MD5sum: b72f30e2b80f7a6840e8da2df3b415ac
+SHA1: 79d054df30f2a95b1da297083982ae18e0e9ccbc
+SHA256: 574e45f759bf8e73e35a31f42148b1f1308588285c134c3eb96576a1f765b2a2
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.4-1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 325
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.4-1_all.deb
+Size: 98064
+MD5sum: fd6afb7bab3bf22cbf8c9720eb510dde
+SHA1: 2bf54501b6807fa22faceb016388abfb3028eb1a
+SHA256: 609ce224659db923fe36c9bd4d0ffadc2964e81169995c0ece8ac7be583f3097
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.5-0ubuntu1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 325
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.5-0ubuntu1_all.deb
+Size: 98102
+MD5sum: 8efcb7c720a7df890320827b98f775e3
+SHA1: 7e0a77078f986cc978171e4320ea37f8e499dc98
+SHA256: edfebca9aed01f039f360b2eb5543752ab5e4be616c527a4f8c6b8faed255426
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.5-1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 325
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.5-1_all.deb
+Size: 98090
+MD5sum: 24ac2672a6a6349849aaac346a73edd7
+SHA1: a537ab93c283f8a595f1167595558354b27d04ab
+SHA256: 3ee5029b69f7e52e629fd39729cb6932123c707df4250c73cb32e6e8475275bf
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.6-0ubuntu1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 326
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.6-0ubuntu1_all.deb
+Size: 98472
+MD5sum: 7513913842d1839401db8848f0ea1109
+SHA1: 3d73cea1347bdba0b9e7ea14e81e2ccb1947bbd4
+SHA256: 212fd1f267b25df2a1e0a579a56ac143a9699ed0e517d8fe6aa4461bfa42a0e7
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-gb-scripter
+Version: 3.22.6-1
+Architecture: all
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Installed-Size: 326
+Depends: gambas3-runtime (>= 3.21), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.21), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.21), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-util (>= 3.21), gambas3-gb-util (<< 3.99.0), gambas3-gb-xml (>= 3.21), gambas3-gb-xml (<< 3.99.0), gambas3-gb-highlight (>= 3.21), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-gb-scripter_3.22.6-1_all.deb
+Size: 98456
+MD5sum: dbec21eb18c1dc570b79daece03cc23b
+SHA1: d5df53550fbe9cecfc4f1fb7394993a18cef9a42
+SHA256: 4de4f5ebfa3e9fb12033860957fb305f01d1f8020d9a4134ba15ed627024fa2d
+Section: contrib/libs
+Priority: optional
+Description: Scripter Component, execute scripts and load script based plugins
+ Scripter Component, execute scripts and load script based plugins
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.19.2-1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 570
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0), gambas3-gb-highlight (>= 3.17), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-image (>= 3.17), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.17), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.17), gambas3-gb-signal (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.19.2-1_all.deb
+Size: 155284
+MD5sum: f1f747437012c0ed4483bf2846e45eb7
+SHA1: f174f4ee3dc56a0a800252f3893fc34ba820f1d5
+SHA256: c2a8144703e60781a814ddc50a116ad5dcc488835f9b3fcc9efd67887bee1194
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Latest Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.19.3-1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 406
+Depends: gambas3-runtime (>= 3.17), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.17), gambas3-gb-image (<< 3.99.0), gambas3-gb-eval-highlight (>= 3.17), gambas3-gb-eval-highlight (<< 3.99.0), gambas3-gb-pcre (>= 3.17), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.17), gambas3-gb-signal (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.19.3-1_all.deb
+Size: 113148
+MD5sum: 66b8153fb0bf6c9b700d276a0199168c
+SHA1: 3cd124826b512bed4d89b907ce884715dca505ad
+SHA256: 45aaa90857ea72389ee462742b9b2027aa3f10b469761cd0fe2cb0f7b8bfc076
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 3.19.3 Drops ShmMem as it has moved to a seperate repository
+ justlostintime/shmmem.
+ Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.24.26-0ubuntu1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 478
+Depends: gambas3-runtime (>= 3.22), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.22), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.22), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.22), gambas3-gb-signal (<< 3.99.0), gambas3-gb-highlight (>= 3.22), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.24.26-0ubuntu1_all.deb
+Size: 134696
+MD5sum: 0bb3da5efbcbfc606a30cb10ca1bd48d
+SHA1: d7a0c4d1d7d8cb1771ddf954f4e3e405b57781e8
+SHA256: 4f376e754f668d2577888465f00b8af7e46d44585d49fd41ea1f94e6a23113ee
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 3.19.3 Drops ShmMem as it has moved to a seperate repository
+ justlostintime/shmmem.
+ Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.24.26-1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 478
+Depends: gambas3-runtime (>= 3.22), gambas3-runtime (<< 3.99.0), gambas3-gb-image (>= 3.22), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.22), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.22), gambas3-gb-signal (<< 3.99.0), gambas3-gb-highlight (>= 3.22), gambas3-gb-highlight (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.24.26-1_all.deb
+Size: 134684
+MD5sum: a179bd8ae9419aae2d7f2335de209736
+SHA1: bfdbbd7156aca9a64411295bf7ad06d89f73a95d
+SHA256: 3e7e58e6a65d304620251d69641a3fc5b51245dbea2e96e0f4a01328d89d7b9a
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 3.19.3 Drops ShmMem as it has moved to a seperate repository
+ justlostintime/shmmem.
+ Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.25.0-0ubuntu1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 478
+Depends: gambas3-runtime (>= 3.22), gambas3-runtime (<< 3.99.0), gambas3-gb-highlight (>= 3.22), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-image (>= 3.22), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.22), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.22), gambas3-gb-signal (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.25.0-0ubuntu1_all.deb
+Size: 134640
+MD5sum: 9677cf3fd15197ae5b93aa35c94f133b
+SHA1: 4cd3ca528f6b06380cc352e6b37b940cc9f2da8c
+SHA256: 7d9369cc178521787e4e6437fa2b8348df5c9e5a5f7799ee9b30d3f598aaabe9
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 3.19.3 Drops ShmMem as it has moved to a seperate repository
+ justlostintime/shmmem.
+ Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-sharedmem
+Version: 3.25.0-1
+Architecture: all
+Maintainer: brian <brian@westwoodsvcs.com>
+Installed-Size: 478
+Depends: gambas3-runtime (>= 3.22), gambas3-runtime (<< 3.99.0), gambas3-gb-highlight (>= 3.22), gambas3-gb-highlight (<< 3.99.0), gambas3-gb-image (>= 3.22), gambas3-gb-image (<< 3.99.0), gambas3-gb-pcre (>= 3.22), gambas3-gb-pcre (<< 3.99.0), gambas3-gb-signal (>= 3.22), gambas3-gb-signal (<< 3.99.0)
+Filename: ./westwood-sharedmem_3.25.0-1_all.deb
+Size: 134620
+MD5sum: 8d7de4fe04e8df425c623f9776fc1d4c
+SHA1: f8be731f9ef20448b1d7ea8a24ae0b50eaa07b31
+SHA256: 7614eec2c4aeb0aa5a065ea275bac8196a3d76c1e29a77c698f8f8542c5763c4
+Section: contrib/libs
+Priority: optional
+Description: SharedMem is a library to enable shared memory between tasks and...
+ SharedMem is a library to enable shared memory between tasks and threads within
+ a single machine  with real time change notification, un-named shared memory
+ and named shared memory.
+ Version 3.19.3 Drops ShmMem as it has moved to a seperate repository
+ justlostintime/shmmem.
+ Version 3.19.1, added rename and speed refinements
+ Version 2 improves on speed 50% increase and variable lock/unlock reliability
+ Project contains both versions
+ Version              SharedMem release 3.18.3          production quality
+ Version              ShmMem      release 3.18.3          Beta quality
+ This is a Gambas library.
+
+Package: westwood-shmmem
+Version: 2.1.17-7
+Architecture: all
+Maintainer: brian <justlostintime@gmail.com>
+Installed-Size: 374
+Depends: gambas3-runtime (>= 3.18), gambas3-runtime (<< 3.99.0)
+Filename: ./westwood-shmmem_2.1.17-7_all.deb
+Size: 110410
+MD5sum: bfaa68fd6544a2b336376d87478e0eb5
+SHA1: fc6fcaae1fba5f7d936a345878d3a64991adbe0e
+SHA256: e24fdbaef8512f4b56718270d95657106c07d4f5aae4756905818d65a9827aa9
+Section: contrib/libs
+Priority: optional
+Description: This provides an interface to the Linux Shared memory functions.
+ This provides an interface to the Linux Shared memory functions. Allowing the
+ creation and sharing of shared memory segments across any number of local
+ applications or tasks. Added A gambas script to graphically monitor the Shared
+ Memory.
+ Oops, changed back to a library, had to debug as a component
+ Added _read _write serialization for shm datatypes
+ Bug fix for each with symbols..
+ More bug fixes, updateded web address to go to wiki, online information for
+ shmmem
+ Added class ShmValue to create a single value in shared memory
+ Updated Automatically convert Gambas Native arrays to ShmArrays in shared
+ memory. Performace...
+ Extended Array, with toCvs FromCvs, import, export, redim, and copy
+ Updated Buf fixes, lists and Arrays
+ Updated to add static arrays of variant values max 10 dimensions.
+ Updated such that array,list ans queues can be access by tag name.
+ Updated to by default use locks for all lists/queues. Lock are localized to the
+ specific list or queue being changed.
+ To do this it implements  an interface which allows any valid gambas object or
+ variable to be directly stored or accessed via the interface
+ example::
+ Public Sub Main()
+ MyShm = new ShmMem
+ With MyShm
+  !a = "this"
+  !b = 1
+ print !a, !b
+ end with
+ end
+ This is a Gambas library.
+
+Package: westwood-shmmem
+Version: 2.4.1-0ubuntu1
+Architecture: all
+Maintainer: brian <justlostintime@gmail.com>
+Installed-Size: 679
+Depends: gambas3-runtime (>= 3.20), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.20), gambas3-gb-args (<< 3.99.0), gambas3-gb-dbus (>= 3.20), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-logging (>= 3.20), gambas3-gb-logging (<< 3.99.0), gambas3-gb-net (>= 3.20), gambas3-gb-net (<< 3.99.0), gambas3-gb-signal (>= 3.20), gambas3-gb-signal (<< 3.99.0), gambas3-gb-util-web (>= 3.20), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-net-smtp (>= 3.20), gambas3-gb-net-smtp (<< 3.99.0)
+Filename: ./westwood-shmmem_2.4.1-0ubuntu1_all.deb
+Size: 179404
+MD5sum: b730a55c10b266045cd164fc7125c8d4
+SHA1: 389024dc58692e64d5c8429264941a5b62ac39c3
+SHA256: a017fc2360fad6a1fa3be6098b0cda435371cda06a086f9544e99075c99f39c1
+Section: contrib/libs
+Priority: optional
+Description: A lot of work on crashes and bugs, a lot of cleanup on the examp...
+ A lot of work on crashes and bugs, a lot of cleanup on the examples. uses 3.21
+ as a base. documentation is very much cleaned up. The wiki has more detailed
+ descriptions of function.
+ This provides an interface to the Linux Shared memory functions. Allowing the
+ creation and sharing of shared memory segments across any number of local
+ applications or tasks. Added A gambas script to graphically monitor the Shared
+ Memory.
+ Oct 8 2026 fixed error found during 2 pass compiler, updated exec binary code
+ to actually work again
+ Updated to remove waits in semi handling
+ Updated  both C and asm builds in template directory for Thread Demo
+ New  Added WaitComplete and NoWait interface to threads started
+ New optimized execution and samples
+ NEW - added a c example of building an executable thread, includes build script
+ New - added more detailed examples using executable segments
+ New - Added support for executable shared memory segments added
+              ability to load x86 or arm code blocks and execute
+              this allows the application to directly generate JIT raw code and
+              jump to it as a thread on current application. The call to execute
+              waits for the threads completion before continuing.
+ New - Allow Gambas native values to be saved as ShmMem Symbols
+              for loading into an image.
+ Updated Export and import to allow for any type of array content
+ Bug fix - validate memory before operation.
+ Added Close method then must now be called before application exits, fixes
+ circular refrence and unrelease blocks
+ Oops, changed back to a library, had to debug as a component
+ Added _read _write serialization for shm datatypes
+ Bug fix for each with symbols..
+ More bug fixes, updateded web address to go to wiki, online information for
+ shmmem
+ Added class ShmValue to create a single value in shared memory
+ Updated Automatically convert Gambas Native arrays to ShmArrays in shared
+ memory. Performace...
+ Extended Array, with toCvs FromCvs, import, export, redim, and copy
+ Updated Buf fixes, lists and Arrays
+ Updated to add static arrays of variant values max 10 dimensions.
+ Updated such that array,list ans queues can be access by tag name.
+ Updated to by default use locks for all lists/queues. Lock are localized to the
+ specific list or queue being changed.
+ To do this it implements  an interface which allows any valid gambas object or
+ variable to be directly stored or accessed via the interface
+ example::
+ Public Sub Main()
+ MyShm = new ShmMem
+ With MyShm
+  !a = "this"
+  !b = 1
+ print !a, !b
+ end with
+ end
+ This is a Gambas library.
+
+Package: westwood-shmmem
+Version: 2.4.1-1
+Architecture: all
+Maintainer: brian <justlostintime@gmail.com>
+Installed-Size: 679
+Depends: gambas3-runtime (>= 3.20), gambas3-runtime (<< 3.99.0), gambas3-gb-args (>= 3.20), gambas3-gb-args (<< 3.99.0), gambas3-gb-dbus (>= 3.20), gambas3-gb-dbus (<< 3.99.0), gambas3-gb-logging (>= 3.20), gambas3-gb-logging (<< 3.99.0), gambas3-gb-net (>= 3.20), gambas3-gb-net (<< 3.99.0), gambas3-gb-signal (>= 3.20), gambas3-gb-signal (<< 3.99.0), gambas3-gb-util-web (>= 3.20), gambas3-gb-util-web (<< 3.99.0), gambas3-gb-net-smtp (>= 3.20), gambas3-gb-net-smtp (<< 3.99.0)
+Filename: ./westwood-shmmem_2.4.1-1_all.deb
+Size: 179390
+MD5sum: f5884f7ae4fdc7a6c58560a1a3b1c0e2
+SHA1: 0b4ca09c1304fff95d966cf30d3ad5379335c21f
+SHA256: f106bfdb315aae324edfc9003739aff94e043d3cb295e68d84f9e239ed3f6654
+Section: contrib/libs
+Priority: optional
+Description: A lot of work on crashes and bugs, a lot of cleanup on the examp...
+ A lot of work on crashes and bugs, a lot of cleanup on the examples. uses 3.21
+ as a base. documentation is very much cleaned up. The wiki has more detailed
+ descriptions of function.
+ This provides an interface to the Linux Shared memory functions. Allowing the
+ creation and sharing of shared memory segments across any number of local
+ applications or tasks. Added A gambas script to graphically monitor the Shared
+ Memory.
+ Oct 8 2026 fixed error found during 2 pass compiler, updated exec binary code
+ to actually work again
+ Updated to remove waits in semi handling
+ Updated  both C and asm builds in template directory for Thread Demo
+ New  Added WaitComplete and NoWait interface to threads started
+ New optimized execution and samples
+ NEW - added a c example of building an executable thread, includes build script
+ New - added more detailed examples using executable segments
+ New - Added support for executable shared memory segments added
+              ability to load x86 or arm code blocks and execute
+              this allows the application to directly generate JIT raw code and
+              jump to it as a thread on current application. The call to execute
+              waits for the threads completion before continuing.
+ New - Allow Gambas native values to be saved as ShmMem Symbols
+              for loading into an image.
+ Updated Export and import to allow for any type of array content
+ Bug fix - validate memory before operation.
+ Added Close method then must now be called before application exits, fixes
+ circular refrence and unrelease blocks
+ Oops, changed back to a library, had to debug as a component
+ Added _read _write serialization for shm datatypes
+ Bug fix for each with symbols..
+ More bug fixes, updateded web address to go to wiki, online information for
+ shmmem
+ Added class ShmValue to create a single value in shared memory
+ Updated Automatically convert Gambas Native arrays to ShmArrays in shared
+ memory. Performace...
+ Extended Array, with toCvs FromCvs, import, export, redim, and copy
+ Updated Buf fixes, lists and Arrays
+ Updated to add static arrays of variant values max 10 dimensions.
+ Updated such that array,list ans queues can be access by tag name.
+ Updated to by default use locks for all lists/queues. Lock are localized to the
+ specific list or queue being changed.
+ To do this it implements  an interface which allows any valid gambas object or
+ variable to be directly stored or accessed via the interface
+ example::
+ Public Sub Main()
+ MyShm = new ShmMem
+ With MyShm
+  !a = "this"
+  !b = 1
+ print !a, !b
+ end with
+ end
+ This is a Gambas library.
+

@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Mon, 07 Dec 2026 12:00:00 +0000
+Source: westwood-sharedmem
+Binary: westwood-sharedmem
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 3.25.0-1
+Distribution: unstable
+Urgency: low
+Maintainer: brian <brian@westwoodsvcs.com>
+Changed-By: brian <brian@westwoodsvcs.com>
+Description:
+ westwood-sharedmem - SharedMem is a library to enable shared memory between tasks and.
+Changes:
+ westwood-sharedmem (3.25.0-1) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1:
+ d6353955159a674d58304414f6a0b176c7664a24 1143 westwood-sharedmem_3.25.0-1.dsc
+ 22d07932196871b270a62465de69a6d4faf48230 3295 westwood-sharedmem_3.25.0-1.diff.gz
+ f8be731f9ef20448b1d7ea8a24ae0b50eaa07b31 134620 westwood-sharedmem_3.25.0-1_all.deb
+ 4f506cdfa6220b376c1b2eaaa969e7adb94fad1c 7425 westwood-sharedmem_3.25.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 43eb382c767d4795d11a4daf217e99dc1079a04cd74d71d16befd30cf0492d3a 1143 westwood-sharedmem_3.25.0-1.dsc
+ e3e0b5fb217f3ed181fa0d626456be0772e9e72d491dea6020f2251da2d38610 3295 westwood-sharedmem_3.25.0-1.diff.gz
+ 7614eec2c4aeb0aa5a065ea275bac8196a3d76c1e29a77c698f8f8542c5763c4 134620 westwood-sharedmem_3.25.0-1_all.deb
+ fde3fc3bd0425e173396d198b76469fde4846cbe93c621f217a32f8bb91deb2c 7425 westwood-sharedmem_3.25.0-1_amd64.buildinfo
+Files:
+ 81e6f640123c4b1bd72b1bf2780fa070 1143 contrib/libs optional westwood-sharedmem_3.25.0-1.dsc
+ 12c1c56a35f6905252fb0f8755c305d8 3295 contrib/libs optional westwood-sharedmem_3.25.0-1.diff.gz
+ 8d7de4fe04e8df425c623f9776fc1d4c 134620 contrib/libs optional westwood-sharedmem_3.25.0-1_all.deb
+ 7a16bdc10e454cd8e40b361123573a8d 7425 contrib/libs optional westwood-sharedmem_3.25.0-1_amd64.buildinfo

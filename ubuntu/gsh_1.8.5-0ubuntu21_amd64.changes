@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Thu, 24 Dec 2026 12:00:00 +0000
+Source: gsh
+Binary: gsh
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.8.5-0ubuntu21
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh        - Gambas interactive shell/scripter Advanced Replacement for sh/bas
+Changes:
+ gsh (1.8.5-0ubuntu21) unstable; urgency=low
+ .
+   * new appimage source
+Checksums-Sha1:
+ 2a8b3d93c79096a33dfd2fbdb63143264ceb5430 1756 gsh_1.8.5-0ubuntu21.dsc
+ 4fd69ae7cbfd7ef768e7a8c79f8fab41efc90228 14869 gsh_1.8.5-0ubuntu21.diff.gz
+ 3660f3ce464ff0bac04c9e412c32f49670342b48 1549430 gsh_1.8.5-0ubuntu21_all.deb
+ 538314c62b6bc4de101b34bf7f8c229f85dfc655 9334 gsh_1.8.5-0ubuntu21_amd64.buildinfo
+Checksums-Sha256:
+ 88c72e01af3720861d73617c5bbb2d383a2502bf2c830538f6659ff3daa247f3 1756 gsh_1.8.5-0ubuntu21.dsc
+ 6d66059c1b84e3faaca9febfcfe45595718484d7fd550f35241cb4fc38797370 14869 gsh_1.8.5-0ubuntu21.diff.gz
+ 0d53e93c18f17c309256beeddd0144863cec56c5083e5a4456fa0d4ce4e3ceea 1549430 gsh_1.8.5-0ubuntu21_all.deb
+ eea0d95927088f5788fab81f1dff9ee26f79a6dd60da34e43dc5ff86dc7a07a2 9334 gsh_1.8.5-0ubuntu21_amd64.buildinfo
+Files:
+ a81e021dfa6c3d4102aeba2b2ff91ccc 1756 contrib/shells optional gsh_1.8.5-0ubuntu21.dsc
+ a2e1bd204cfe0c53a5fd2eb5ebf51109 14869 contrib/shells optional gsh_1.8.5-0ubuntu21.diff.gz
+ 9e283cc8ee22c51f1a4024be82358556 1549430 contrib/shells optional gsh_1.8.5-0ubuntu21_all.deb
+ 4e8ce5dd33912251fcf63b678e7bc02e 9334 contrib/shells optional gsh_1.8.5-0ubuntu21_amd64.buildinfo

@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Thu, 03 Dec 2026 12:00:00 +0000
+Source: westwood-gb-scripter
+Binary: westwood-gb-scripter
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 3.22.5-1
+Distribution: unstable
+Urgency: low
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Changed-By: Westwood Justlostiontime <justlostintime@gmail.com>
+Description:
+ westwood-gb-scripter - Scripter Component, execute scripts and load script based plugins
+Changes:
+ westwood-gb-scripter (3.22.5-1) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1:
+ b5801df301b8b6886d1ef78f51a7d90921aa3583 1232 westwood-gb-scripter_3.22.5-1.dsc
+ 961d02fe4f0bdfbd3fb4bdff30a6a8b089ab569a 2051 westwood-gb-scripter_3.22.5-1.diff.gz
+ a537ab93c283f8a595f1167595558354b27d04ab 98090 westwood-gb-scripter_3.22.5-1_all.deb
+ 52d9d3d3d9d99ee909aa567ab5a882b583bd7d68 7488 westwood-gb-scripter_3.22.5-1_amd64.buildinfo
+Checksums-Sha256:
+ 72166e144362667fa9d2b4d8f754e07da6786f5b425a916d303e7571595ca21b 1232 westwood-gb-scripter_3.22.5-1.dsc
+ 57a701ea0c7a8d0d09fae230d95990cfde0b7bed16e3d66b2a7335c8bdac1a46 2051 westwood-gb-scripter_3.22.5-1.diff.gz
+ 3ee5029b69f7e52e629fd39729cb6932123c707df4250c73cb32e6e8475275bf 98090 westwood-gb-scripter_3.22.5-1_all.deb
+ e48139310b174538181276c12445fff4de2f7be623563b2b07b8bff2fb97adad 7488 westwood-gb-scripter_3.22.5-1_amd64.buildinfo
+Files:
+ 615e0f79576c00efcfcd84c84a6b1e5c 1232 contrib/libs optional westwood-gb-scripter_3.22.5-1.dsc
+ 16912d36980ac0c875ac8bc4647ee8fa 2051 contrib/libs optional westwood-gb-scripter_3.22.5-1.diff.gz
+ 24ac2672a6a6349849aaac346a73edd7 98090 contrib/libs optional westwood-gb-scripter_3.22.5-1_all.deb
+ 485a4f37d018b6a9c598b89590e44a7a 7488 contrib/libs optional westwood-gb-scripter_3.22.5-1_amd64.buildinfo
