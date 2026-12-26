@@ -2,19 +2,19 @@ Format: 1.0
 Source: gsh
 Binary: gsh
 Architecture: all source
-Version: 1.8.5-21
+Version: 1.8.5-0ubuntu22
 Checksums-Md5:
- bd583a12ad80c10e5f0ba9c2fc300f9b 1728 gsh_1.8.5-21.dsc
- be47bcf8a09849f1be6359dd2028961b 1549220 gsh_1.8.5-21_all.deb
+ 48a750bb7ad46781eb99a683ba6a2245 1756 gsh_1.8.5-0ubuntu22.dsc
+ 10c3359415c81403122d5fdfd0434d13 1550724 gsh_1.8.5-0ubuntu22_all.deb
 Checksums-Sha1:
- 7f7b5dca0e4c09037f295770234b828fd053710b 1728 gsh_1.8.5-21.dsc
- 4bf32aff6b81d2035421151bb3314226aed5411a 1549220 gsh_1.8.5-21_all.deb
+ d9b82ee540945b904e7f2c6ca922249a574392ce 1756 gsh_1.8.5-0ubuntu22.dsc
+ 6d8cbed31260992b489026085e88786ea8ca9922 1550724 gsh_1.8.5-0ubuntu22_all.deb
 Checksums-Sha256:
- cb1f6b6790b04762b145552428e9d7b72b6f672cf8aa0445fffee0973ed9fae2 1728 gsh_1.8.5-21.dsc
- 74390fbe6aefc6af268db2abc7152a30847b0d0eb7e61f35c900f2d3a3a2ab83 1549220 gsh_1.8.5-21_all.deb
+ 5105e2dd218536ec17bc857ffc304a8691cf820eaf300ffa3ace2eff77cfe537 1756 gsh_1.8.5-0ubuntu22.dsc
+ a8d004a1f93e0f52dcfd4cd3696c01fc9083666096d49c841c853cecc3b49479 1550724 gsh_1.8.5-0ubuntu22_all.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Thu, 24 Dec 2026 08:57:36 -0800
+Build-Date: Fri, 25 Dec 2026 17:54:20 -0800
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-libraries
@@ -59,24 +59,24 @@ Installed-Build-Depends:
  g++-13 (= 13.3.0-6ubuntu2~24.04.2),
  g++-13-x86-64-linux-gnu (= 13.3.0-6ubuntu2~24.04.2),
  g++-x86-64-linux-gnu (= 4:13.2.0-7ubuntu1),
- gambas3-dev-tools (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-args (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-compress (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-dbus (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-dbus-trayicon (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-highlight (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-image (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-net (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-net-curl (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-net-smtp (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-pcre (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-signal (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-term (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-util (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-util-web (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-xml (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-gb-xml-html (= 3.22.99+git.20261223.d32c5365-1westwood1),
- gambas3-runtime (= 3.22.99+git.20261223.d32c5365-1westwood1),
+ gambas3-dev-tools (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-args (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-compress (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-dbus (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-dbus-trayicon (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-highlight (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-image (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-net (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-net-curl (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-net-smtp (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-pcre (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-signal (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-term (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-util (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-util-web (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-xml (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-gb-xml-html (= 3.22.99+git.20261224.6131b9bd-1westwood1),
+ gambas3-runtime (= 3.22.99+git.20261224.6131b9bd-1westwood4),
  gawk (= 1:5.2.1-2ubuntu0.1),
  gcc (= 4:13.2.0-7ubuntu1),
  gcc-13 (= 13.3.0-6ubuntu2~24.04.2),
@@ -244,4 +244,4 @@ Environment:
  LC_PAPER="en_US.UTF-8"
  LC_TELEPHONE="en_US.UTF-8"
  LC_TIME="en_US.UTF-8"
- SOURCE_DATE_EPOCH="1798113600"
+ SOURCE_DATE_EPOCH="1798200000"

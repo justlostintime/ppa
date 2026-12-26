@@ -12,15 +12,15 @@ Archlinux version is 3.18.4 until arch updates to 3.19
 # Update for new Releases of Debian/mint/ubuntu
 ```
 sudo -i
-curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | gpg --dearmor > /etc/apt/trusted.gpg.d/westwood-archive-key.gpg
-sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+curl -s --compressed "https://justlostintime.github.io/ppa/ubuntu/KEY.gpg" | gpg --dearmor > /etc/apt/trusted.gpg.d/westwood-archive-key.gpg
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://justlostintime.github.io/ppa/ubuntu/gsh.list"
 sudo apt update
 ```
 
 # Add Additional application source
 ```
-curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
-sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+curl -s --compressed "https://justlostintime.github.io/ppa/ubuntu/KEY.gpg" | sudo apt-key add -
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://justlostintime.github.io/ppa/ubuntu/gsh.list"
 sudo apt update
 ```
 
