@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Fri, 01 Jan 2027 12:00:00 +0000
+Source: westwood-gb-scripter
+Binary: westwood-gb-scripter
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 3.22.9-0ubuntu3
+Distribution: unstable
+Urgency: low
+Maintainer: Westwood Justlostiontime <justlostintime@gmail.com>
+Changed-By: Westwood Justlostiontime <justlostintime@gmail.com>
+Description:
+ westwood-gb-scripter - Scripter Component, execute scripts and load script based plugins
+Changes:
+ westwood-gb-scripter (3.22.9-0ubuntu3) unstable; urgency=low
+ .
+   * updates to support fedora installs
+Checksums-Sha1:
+ b85ce286918eec08bd213b67457d37d89beb0c3d 1260 westwood-gb-scripter_3.22.9-0ubuntu3.dsc
+ 2d5334452588717b4d51410df9243a497d3615bc 2857 westwood-gb-scripter_3.22.9-0ubuntu3.diff.gz
+ 0181f72141687f99b3564ac9699b24f779185acb 99988 westwood-gb-scripter_3.22.9-0ubuntu3_all.deb
+ b378c524741cf6ee05e14c5fe2b497242c323252 7610 westwood-gb-scripter_3.22.9-0ubuntu3_amd64.buildinfo
+Checksums-Sha256:
+ 3f1a56e66b96c932fd2c8836643c400fbe9309d8ff62871c4ca5ff848986d576 1260 westwood-gb-scripter_3.22.9-0ubuntu3.dsc
+ 4c7b02f31a11b8c41c6e78c971fb8418ef600825105d6c514e4cd70c82ec178a 2857 westwood-gb-scripter_3.22.9-0ubuntu3.diff.gz
+ 743d837bf4ec4560b52daf19bc23c6933fba2c108a554a854a91a7802cd79581 99988 westwood-gb-scripter_3.22.9-0ubuntu3_all.deb
+ 9155af69bdd171b9dcf01594b64ab92384aa9ec5854cf033b322a30cbb63be0b 7610 westwood-gb-scripter_3.22.9-0ubuntu3_amd64.buildinfo
+Files:
+ 628fa6d799af1e1b83ec9acb893fabb7 1260 contrib/libs optional westwood-gb-scripter_3.22.9-0ubuntu3.dsc
+ e6a77dcdecad6f2d9194d4e7105786ce 2857 contrib/libs optional westwood-gb-scripter_3.22.9-0ubuntu3.diff.gz
+ c75a963d8e76142b94fad48a91099a4b 99988 contrib/libs optional westwood-gb-scripter_3.22.9-0ubuntu3_all.deb
+ 2e03f8ffba1a27443c438f85f11d1325 7610 contrib/libs optional westwood-gb-scripter_3.22.9-0ubuntu3_amd64.buildinfo

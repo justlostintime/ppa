@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Tue, 29 Dec 2026 12:00:00 +0000
+Source: westwood-shmmem
+Binary: westwood-shmmem
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 2.4.3-3
+Distribution: unstable
+Urgency: low
+Maintainer: brian <justlostintime@gmail.com>
+Changed-By: brian <justlostintime@gmail.com>
+Description:
+ westwood-shmmem - A lot of work on crashes and bugs, a lot of cleanup on the examp.
+Changes:
+ westwood-shmmem (2.4.3-3) unstable; urgency=low
+ .
+   * Updates to support mint 27
+Checksums-Sha1:
+ 9f038ce07c73bd642b5927db3fc4750aa378bb0a 1287 westwood-shmmem_2.4.3-3.dsc
+ 80ea541e9dcc476419e621fd6642b8ddde8e8e2c 3913 westwood-shmmem_2.4.3-3.diff.gz
+ 07ce15fad35cbc1a82fc3f391574d5e988648419 177050 westwood-shmmem_2.4.3-3_all.deb
+ d3fa3881c3784552d14846aedaeb21cd11a8dba3 7758 westwood-shmmem_2.4.3-3_amd64.buildinfo
+Checksums-Sha256:
+ d256ab19c1104e2951099d8dcf39c799c9a6b1167ac786eb6dce5698c4d4c2c8 1287 westwood-shmmem_2.4.3-3.dsc
+ a8f43e66b56ebe925e7454691b817f058ff1b9800cd9f504f9a1871eefbcb6a7 3913 westwood-shmmem_2.4.3-3.diff.gz
+ 7223c47157ac9557c5314a4aaa6ebccd09b01e9a5b389bbd437931623c0e5e2f 177050 westwood-shmmem_2.4.3-3_all.deb
+ 3e17013acef45c273022d0a3b3485e0bae224d1ac879c2ccbca90c58f0519175 7758 westwood-shmmem_2.4.3-3_amd64.buildinfo
+Files:
+ 4aa9cb433a5c593c386a26f6ade19f96 1287 contrib/libs optional westwood-shmmem_2.4.3-3.dsc
+ 506916c0b943167bfdfe2cfbd27b5fae 3913 contrib/libs optional westwood-shmmem_2.4.3-3.diff.gz
+ 5c50b83412ff46434ab7d644b90d8ac5 177050 contrib/libs optional westwood-shmmem_2.4.3-3_all.deb
+ a783236f7bbccbb2ae118b496201440d 7758 contrib/libs optional westwood-shmmem_2.4.3-3_amd64.buildinfo

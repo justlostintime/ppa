@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Tue, 29 Dec 2026 12:00:00 +0000
+Source: westwood-shmmem
+Binary: westwood-shmmem
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 2.4.3-0ubuntu3
+Distribution: unstable
+Urgency: low
+Maintainer: brian <justlostintime@gmail.com>
+Changed-By: brian <justlostintime@gmail.com>
+Description:
+ westwood-shmmem - A lot of work on crashes and bugs, a lot of cleanup on the examp.
+Changes:
+ westwood-shmmem (2.4.3-0ubuntu3) unstable; urgency=low
+ .
+   * Updates to support mint 27
+Checksums-Sha1:
+ 50d20451d35821c6fd713ed5dfcbf34c61cd8144 1315 westwood-shmmem_2.4.3-0ubuntu3.dsc
+ 661595a308f72931e3fe50d1424bff4e5ff7ed53 3977 westwood-shmmem_2.4.3-0ubuntu3.diff.gz
+ e7ddbcd96f5787c40dbeacce39b6bf91a445325f 177068 westwood-shmmem_2.4.3-0ubuntu3_all.deb
+ 3e79af05dd2c1631422841cc461ae5988220967e 7807 westwood-shmmem_2.4.3-0ubuntu3_amd64.buildinfo
+Checksums-Sha256:
+ a55a5334e0e65abac59d9092e082cee16687eaad13d6a661209e2ba397b66f2f 1315 westwood-shmmem_2.4.3-0ubuntu3.dsc
+ e5c14ec104e8e627dea4fde765abfa4b7a184e65ce5dd6b2f2dae6d67dc1962f 3977 westwood-shmmem_2.4.3-0ubuntu3.diff.gz
+ bf0149ad36e8ac492ba093feb935e9e38b7d59f2c46547b50e13c10cff936b41 177068 westwood-shmmem_2.4.3-0ubuntu3_all.deb
+ 775dfbf3f7eee7c428880a171b39102e993f04a5c576e97323d2d23ac17b0b8d 7807 westwood-shmmem_2.4.3-0ubuntu3_amd64.buildinfo
+Files:
+ d9e2838a8879a0c2ca2a7269e6e0ac74 1315 contrib/libs optional westwood-shmmem_2.4.3-0ubuntu3.dsc
+ 0293c170476cf08224f696b63b9a0574 3977 contrib/libs optional westwood-shmmem_2.4.3-0ubuntu3.diff.gz
+ 8bee5025622b17323fe7f3e0aca3e3d6 177068 contrib/libs optional westwood-shmmem_2.4.3-0ubuntu3_all.deb
+ 23e616651095e3de05493a95037f314c 7807 contrib/libs optional westwood-shmmem_2.4.3-0ubuntu3_amd64.buildinfo

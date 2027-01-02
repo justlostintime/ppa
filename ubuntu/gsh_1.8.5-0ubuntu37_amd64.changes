@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Sat, 02 Jan 2027 12:00:00 +0000
+Source: gsh
+Binary: gsh
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.8.5-0ubuntu37
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh        - Gambas interactive shell/scripter Advanced Replacement for sh/bas
+Changes:
+ gsh (1.8.5-0ubuntu37) unstable; urgency=low
+ .
+   * updated for new terminal
+Checksums-Sha1:
+ b45431cfd18e7da20b632510f1063cc415b7589f 1776 gsh_1.8.5-0ubuntu37.dsc
+ 9e2dfdc9cf9df2eaee76f99cb05239c2356438b5 16878 gsh_1.8.5-0ubuntu37.diff.gz
+ aeaa9fda1d5ac3b8a75b04692829cc368cb5c8dd 1596930 gsh_1.8.5-0ubuntu37_all.deb
+ c480ea8e8f21529e8182f6dbaab56c9d165badc1 9400 gsh_1.8.5-0ubuntu37_amd64.buildinfo
+Checksums-Sha256:
+ 31cd6980c8220cd10c39310b723be878bf7ad037ee9edad9ca069753641eb805 1776 gsh_1.8.5-0ubuntu37.dsc
+ be41d83bdd64fc296cc82207c81dde26101ce4576311dd819c694b975c8d6949 16878 gsh_1.8.5-0ubuntu37.diff.gz
+ c8e44d3d5429a63e8e1963cd4cb3ba973f540cf09c34d2f481c3db7d9d0d9772 1596930 gsh_1.8.5-0ubuntu37_all.deb
+ 694a3d5db868cb8fb145d77f26e546ad9e63be563e54e675d2adbfea2a83c05e 9400 gsh_1.8.5-0ubuntu37_amd64.buildinfo
+Files:
+ a86d24695906efde47240764aabd7a6b 1776 contrib/shells optional gsh_1.8.5-0ubuntu37.dsc
+ 748fee2fb0cd70f4df0693f3056275e3 16878 contrib/shells optional gsh_1.8.5-0ubuntu37.diff.gz
+ 3f0f5f93af8705c28d93ef259bf9f97c 1596930 contrib/shells optional gsh_1.8.5-0ubuntu37_all.deb
+ 679ac18200a2be105ae6597494d4695d 9400 contrib/shells optional gsh_1.8.5-0ubuntu37_amd64.buildinfo

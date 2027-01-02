@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Sat, 02 Jan 2027 12:00:00 +0000
+Source: gsh-terminal
+Binary: gsh-terminal
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 0.1.0-3
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh-terminal - A terminal window written in Gambas: runs your shell or a command
+Changes:
+ gsh-terminal (0.1.0-3) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1:
+ 580c66c9841553ee51dd1b130c7220f259e49c27 1199 gsh-terminal_0.1.0-3.dsc
+ 6a38cbb43b617bb02cb3fa5020261ef43704c846 1853 gsh-terminal_0.1.0-3.diff.gz
+ 67d34f3596d58625a1fab714470769e43a365a45 73582 gsh-terminal_0.1.0-3_all.deb
+ ea42b8927e15455c0798c219a9a8e1e3f02df936 12201 gsh-terminal_0.1.0-3_amd64.buildinfo
+Checksums-Sha256:
+ 1fa88164fe46fc3ab80ece1f4eed34cce7ce9ad3626579e95b85a193281dc4ed 1199 gsh-terminal_0.1.0-3.dsc
+ f905bbb010517b25701f5022403e22292871e12c1936cdaea12c18e1453e81fe 1853 gsh-terminal_0.1.0-3.diff.gz
+ 011a4c6a1d70e45fc3c59ee717d44e5fe4c7870470d86c48700dbc137133de3d 73582 gsh-terminal_0.1.0-3_all.deb
+ 546830b30247375dd73cc34418641b617f5c69738a47c77c083d125bc3d2cebf 12201 gsh-terminal_0.1.0-3_amd64.buildinfo
+Files:
+ 9099894cf58a1b30aa95b045b7f68cb3 1199 contrib/utils optional gsh-terminal_0.1.0-3.dsc
+ f1fd881dbb70391fe00d0b72f7be2b83 1853 contrib/utils optional gsh-terminal_0.1.0-3.diff.gz
+ 39fb60a345bf139b533544f98009fac7 73582 contrib/utils optional gsh-terminal_0.1.0-3_all.deb
+ d96704f7bb555f9d6f1bce15255a43b8 12201 contrib/utils optional gsh-terminal_0.1.0-3_amd64.buildinfo

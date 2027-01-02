@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Sat, 02 Jan 2027 12:00:00 +0000
+Source: gsh-terminal
+Binary: gsh-terminal
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 0.1.0-0ubuntu3
+Distribution: unstable
+Urgency: low
+Maintainer: Brian G <justlostintime@gmail.com>
+Changed-By: Brian G <justlostintime@gmail.com>
+Description:
+ gsh-terminal - A terminal window written in Gambas: runs your shell or a command
+Changes:
+ gsh-terminal (0.1.0-0ubuntu3) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1:
+ d8dcd4928cb8c57092d3eccd076e9dcd0e46ae71 1227 gsh-terminal_0.1.0-0ubuntu3.dsc
+ 24eb666d9d36542499fdfe5d4451330aeeaa68bc 1859 gsh-terminal_0.1.0-0ubuntu3.diff.gz
+ be8f23643e3fb7413b8f73dde3782a8f8d20211a 73592 gsh-terminal_0.1.0-0ubuntu3_all.deb
+ 9628da3471bb95fdb54eecf030a5dde3015aa1c2 12250 gsh-terminal_0.1.0-0ubuntu3_amd64.buildinfo
+Checksums-Sha256:
+ cd8fb63ab9d5a65f47f223712c18a0a7ebb34345674cb3e3f0cc4c52d16ae0c2 1227 gsh-terminal_0.1.0-0ubuntu3.dsc
+ f9f26ad387030589704e59537278db78247756396197c594a7c122fdfe6e8676 1859 gsh-terminal_0.1.0-0ubuntu3.diff.gz
+ 3f077a7fc01ed1a8923537dd425ebb26a15a45ed9294e7e6fd69e10c54f1aaad 73592 gsh-terminal_0.1.0-0ubuntu3_all.deb
+ 5a9adcee6b0520143e7dbd6b7028027053cd15821209a6b401d85b5343706eeb 12250 gsh-terminal_0.1.0-0ubuntu3_amd64.buildinfo
+Files:
+ 7c2da00f22201210bba57b2e6f109748 1227 contrib/utils optional gsh-terminal_0.1.0-0ubuntu3.dsc
+ da4081d80023e4735455df956e10ea14 1859 contrib/utils optional gsh-terminal_0.1.0-0ubuntu3.diff.gz
+ ba6eac002cf26cf305785d1fb76384f7 73592 contrib/utils optional gsh-terminal_0.1.0-0ubuntu3_all.deb
+ e84f96b07d9aac75e7f07f18566f99e5 12250 contrib/utils optional gsh-terminal_0.1.0-0ubuntu3_amd64.buildinfo

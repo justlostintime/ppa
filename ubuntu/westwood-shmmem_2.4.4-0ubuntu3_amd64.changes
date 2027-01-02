@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Fri, 01 Jan 2027 12:00:00 +0000
+Source: westwood-shmmem
+Binary: westwood-shmmem
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 2.4.4-0ubuntu3
+Distribution: unstable
+Urgency: low
+Maintainer: brian <justlostintime@gmail.com>
+Changed-By: brian <justlostintime@gmail.com>
+Description:
+ westwood-shmmem - Shared memory for Gambas: variables, arrays, lists and queues sh.
+Changes:
+ westwood-shmmem (2.4.4-0ubuntu3) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1:
+ dfc0a060a7c73d06ffec21aef2de57ee0641aef4 1315 westwood-shmmem_2.4.4-0ubuntu3.dsc
+ 1059eaf259ebca028cbc97109af46c6fcfcb0660 4154 westwood-shmmem_2.4.4-0ubuntu3.diff.gz
+ 2b4d909b0b792d7438969491b796a4649ea6df33 196622 westwood-shmmem_2.4.4-0ubuntu3_all.deb
+ c8042263658b8dad9683dfd8c62bb16228f67176 7807 westwood-shmmem_2.4.4-0ubuntu3_amd64.buildinfo
+Checksums-Sha256:
+ 53211be83a73b7501b8802b23784def5b77d9c6504cbd8e2f3e5908ec08b3088 1315 westwood-shmmem_2.4.4-0ubuntu3.dsc
+ 1c3d6b9cedcdef15587b1c4436090bcf083491d87cf175e1135379670903df40 4154 westwood-shmmem_2.4.4-0ubuntu3.diff.gz
+ fc7f6271307460810a74c6e5487af2b69afdd0d6cddcd558858370b71093ae86 196622 westwood-shmmem_2.4.4-0ubuntu3_all.deb
+ f47d27bbcbcc18d11860f6fb394c1c159b3b2af20d0be4467a47a7fe4e8b06e7 7807 westwood-shmmem_2.4.4-0ubuntu3_amd64.buildinfo
+Files:
+ 5bd1b0c894dc3d26059624d9b0fd0058 1315 contrib/libs optional westwood-shmmem_2.4.4-0ubuntu3.dsc
+ 2a846ae236a62ba15d642804fd1e43d0 4154 contrib/libs optional westwood-shmmem_2.4.4-0ubuntu3.diff.gz
+ cadab75e5dcfa471ef754c408516fec7 196622 contrib/libs optional westwood-shmmem_2.4.4-0ubuntu3_all.deb
+ 70411ba1415e73cc980f0cf4e8ed1a21 7807 contrib/libs optional westwood-shmmem_2.4.4-0ubuntu3_amd64.buildinfo

@@ -1,0 +1,7 @@
+[gsh]
+name=gsh and the gsh desktop
+baseurl=https://justlostintime.github.io/ppa/fedora/
+enabled=1
+gpgcheck=0
+repo_gpgcheck=1
+gpgkey=https://justlostintime.github.io/ppa/ubuntu/KEY.gpg
